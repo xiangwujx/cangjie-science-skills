@@ -5,7 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der Urteilskraft（《判断力批判》）
 source_chapter: Part II, §§ 68, 71–78, 80–81
 tags: [kant, critique-of-judgement, methodology, cangjie, philosophy]
-related_skills: [cangjie-kant-kant-natural-purpose-organism, cangjie-kant-kant-teleological-antimony-boundary]
+related_skills: [cangjie-kant-natural-purpose-organism, cangjie-kant-teleological-antimony-boundary]
 ---
 
 # 机械论与目的论的互补使用
