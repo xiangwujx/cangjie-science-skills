@@ -48,3 +48,12 @@
 | 历史科学 | `historical-causation-reconstruction` | `uniformity-catastrophe-test` |
 
 **收束 Skill**：`cangjie-whewell-first-cause-inference-boundary`，对应 Book X Chapters IV–V，负责标示经验历史解释与终极根据问题之间的边界。
+
+
+---
+
+# 第二部书目：洛伦茨·奥肯《自然哲学纲要》
+
+完整索引：[books/oken-physiophilosophy/SKILL-INDEX.md](books/oken-physiophilosophy/SKILL-INDEX.md)
+
+共 19 个 Skill：9 组配对能力 + 1 个跨全书批判审查。所有 Skill 以 oken- 为前缀，分布于 skills/oken-*/SKILL.md。
