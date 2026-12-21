@@ -1,6 +1,6 @@
 # 仓颉 · 科学思想与自然哲学 Skill 库
 
-以威廉·惠威尔《科学思想史》（*History of Scientific Ideas*, 1858）为来源，目前收录两部经典：惠威尔《科学思想史》与奥肯《自然哲学纲要》。按各书自身结构蒸馏可执行、可配对的研究 Skill。当前共 44 个 Skill：惠威尔书目 25 个，奥肯书目 19 个。
+以威廉·惠威尔《科学思想史》（*History of Scientific Ideas*, 1858）为来源，目前收录两部经典：惠威尔《科学思想史》与奥肯《自然哲学纲要》。按各书自身结构蒸馏可执行、可配对的研究 Skill。当前共 52 个 Skill：惠威尔书目 25 个，奥肯书目 19 个，跨书目方法论 8 个。
 
 - 首轮交付目标：25 个 Skill：12 对互补方法，另有 1 个全书收束性边界 Skill。
 - 格式：RIA++（R 原文/转述、I 方法论骨架、A1 原书应用、A2 触发场景、E 执行、B 边界）。
@@ -28,3 +28,13 @@
 - [质量审计](books/oken-physiophilosophy/audits/quality-audit.md)
 
 奥肯书目含 19 个 Skill（9 组配对 + 1 个跨全书批判审查），以 oken- 为前缀。
+## 第三层：惠威尔—奥肯跨书目方法论
+
+- [跨书目体系说明](cross-book/README.md)
+- [两位作者比较](cross-book/COMPARISON.md)
+- [统一方法论框架](cross-book/FRAMEWORK.md)
+- [8 个跨书目 Skill 索引](cross-book/SKILL-INDEX.md)
+- [方法论审计](cross-book/audits/methodology-audit.md)
+- [兼容性与不可通约性审计](cross-book/audits/compatibility-audit.md)
+
+第三层不合并两位作者的原有理论，而是建立结构发现、事实确证与理论反思之间的工作接口。
