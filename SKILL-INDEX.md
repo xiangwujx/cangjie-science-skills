@@ -57,3 +57,22 @@
 完整索引：[books/oken-physiophilosophy/SKILL-INDEX.md](books/oken-physiophilosophy/SKILL-INDEX.md)
 
 共 19 个 Skill：9 组配对能力 + 1 个跨全书批判审查。所有 Skill 以 oken- 为前缀，分布于 skills/oken-*/SKILL.md。
+
+---
+
+# 第三层：惠威尔—奥肯跨书目方法论
+
+共 **8 个跨书目 Skill**。它们连接结构发现、概念—经验协调、证据确证与理论修正，但保留两位作者的理论差异。
+
+完整索引：[cross-book/SKILL-INDEX.md](cross-book/SKILL-INDEX.md)
+
+| # | Skill | 中文主题 |
+|---:|---|---|
+| 1 | [whole-fact-bidirectional-analysis](skills/cross-book/whole-fact-bidirectional-analysis/SKILL.md) | 整体—事实双向分析 |
+| 2 | [cross-level-structure-validation](skills/cross-book/cross-level-structure-validation/SKILL.md) | 跨层级结构验证 |
+| 3 | [concept-experience-coordination](skills/cross-book/concept-experience-coordination/SKILL.md) | 概念—经验协调 |
+| 4 | [generation-causation-distinction](skills/cross-book/generation-causation-distinction/SKILL.md) | 生成—因果区分 |
+| 5 | [interdisciplinary-unity-audit](skills/cross-book/interdisciplinary-unity-audit/SKILL.md) | 跨学科统一性审查 |
+| 6 | [analogy-evidence-validity-audit](skills/cross-book/analogy-evidence-validity-audit/SKILL.md) | 类比—证据有效性审计 |
+| 7 | [natural-classification-concept-evolution](skills/cross-book/natural-classification-concept-evolution/SKILL.md) | 自然分类与概念演化 |
+| 8 | [theory-self-correction](skills/cross-book/theory-self-correction/SKILL.md) | 理论体系自我修正 |
