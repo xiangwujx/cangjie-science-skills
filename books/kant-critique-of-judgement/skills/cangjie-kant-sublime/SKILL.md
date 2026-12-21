@@ -5,7 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der Urteilskraft（《判断力批判》）
 source_chapter: Part I, Analytic of the Sublime, §§ 23–29
 tags: [kant, critique-of-judgement, methodology, cangjie, philosophy]
-related_skills: [kant-four-moments-of-taste；kant-beauty-moral-symbol]
+related_skills: [cangjie-kant-kant-four-moments-of-taste, cangjie-kant-kant-beauty-moral-symbol]
 ---
 
 # 崇高经验的数学与力学分析
