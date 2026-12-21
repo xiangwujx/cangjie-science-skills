@@ -5,7 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der Urteilskraft（《判断力批判》）
 source_chapter: Part I, §§ 41–42, 59
 tags: [kant, critique-of-judgement, methodology, cangjie, philosophy]
-related_skills: [kant-disinterest-and-value-distinction；kant-sublime]
+related_skills: [cangjie-kant-kant-disinterest-and-value-distinction, cangjie-kant-kant-sublime]
 ---
 
 # 美作为道德的象征
