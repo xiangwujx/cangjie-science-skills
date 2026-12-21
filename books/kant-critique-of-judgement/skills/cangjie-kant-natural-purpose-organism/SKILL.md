@@ -5,7 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der Urteilskraft（《判断力批判》）
 source_chapter: Part II, Analytic of Teleological Judgement, §§ 64–67
 tags: [kant, critique-of-judgement, methodology, cangjie, philosophy]
-related_skills: [cangjie-kant-kant-mechanism-teleology-coordination, cangjie-kant-kant-internal-external-purposiveness]
+related_skills: [cangjie-kant-mechanism-teleology-coordination, cangjie-kant-internal-external-purposiveness]
 ---
 
 # 自然目的与有机体判断
