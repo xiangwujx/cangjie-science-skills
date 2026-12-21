@@ -21,8 +21,8 @@
 | II. Ontology | Geology | 545–866 | 地球形态、结晶、地质构造与演化 |
 | III. Biology—Of the Whole in Singulars | A. Organosophy / Organogeny | 867–992 | 有机体发生、组织与器官的生成 |
 | III. Biology | Organognosy | 993–1036 | 有机体整体、系统与器官划分 |
-| III. Biology | Vegetable Kingdom: Phytogeny | 1037–? | 植物发生与形态 |
-| III. Biology | Phyto-physiology / Phytology | 植物部分后续 | 植物功能与分类 |
+| III. Biology | Vegetable Kingdom: Phytogeny | 1037–1358 | 植物发生与形态 |
+| III. Biology | Phyto-physiology / Phytology | 1359–1498 / 1499–1754 | 植物功能与分类 |
 | III. Biology | Animal Kingdom: Zoogeny | 1755–2522 | 动物发生与结构 |
 | III. Biology | Physiology | 2523–3064 | 动物整体及器官功能 |
 | III. Biology | Zoology | 3065–3582 | 动物分类与自然阶序 |
