@@ -5,7 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der Urteilskraft（《判断力批判》）
 source_chapter: Part II, §§ 79–91
 tags: [kant, critique-of-judgement, methodology, cangjie, philosophy]
-related_skills: [kant-internal-external-purposiveness；kant-teleological-antimony-boundary]
+related_skills: [cangjie-kant-kant-internal-external-purposiveness, cangjie-kant-kant-teleological-antimony-boundary]
 ---
 
 # 目的论方法、自然系统与终极目的边界
