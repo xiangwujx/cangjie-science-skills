@@ -84,5 +84,5 @@
 
 完整索引：[books/kant-critique-of-judgement/SKILL-INDEX.md](books/kant-critique-of-judgement/SKILL-INDEX.md)
 
-首轮共 **17 个 Skill**：12 个康德原著 Skill，4 个跨书目方法论 Skill。原著层覆盖审美判断、崇高、艺术与天才、自然目的、机械论与目的论、目的论推论边界；跨书目层连接惠威尔的概念—事实协调与奥肯的整体—部分分析。
+首轮共 **17 个 Skill**：13 个康德原著 Skill，4 个跨书目方法论 Skill。原著层覆盖审美判断、崇高、艺术与天才、自然目的、机械论与目的论、目的论推论边界；跨书目层连接惠威尔的概念—事实协调与奥肯的整体—部分分析。
 
