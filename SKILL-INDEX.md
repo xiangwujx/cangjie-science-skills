@@ -1,0 +1,50 @@
+# Skill 索引
+
+共 **25 个 Skill**：12 组配对能力，另设 1 个全书收束性边界 Skill。按原书十编排列。
+
+| # | Skill | 中文主题 |
+|---:|---|---|
+| 1 | [cangjie-whewell-thought-fact-coordination](skills/cangjie-whewell-thought-fact-coordination/SKILL.md) | 思想—事实协调 |
+| 2 | [cangjie-whewell-successive-generalization](skills/cangjie-whewell-successive-generalization/SKILL.md) | 连续概括与理论递进 |
+| 3 | [cangjie-whewell-technical-term-engineering](skills/cangjie-whewell-technical-term-engineering/SKILL.md) | 科学术语工程 |
+| 4 | [cangjie-whewell-theory-fact-audit](skills/cangjie-whewell-theory-fact-audit/SKILL.md) | 理论—事实双向审计 |
+| 5 | [cangjie-whewell-necessary-truth-boundary](skills/cangjie-whewell-necessary-truth-boundary/SKILL.md) | 必然真理边界辨析 |
+| 6 | [cangjie-whewell-experience-evidence-calibration](skills/cangjie-whewell-experience-evidence-calibration/SKILL.md) | 经验检验与证据校准 |
+| 7 | [cangjie-whewell-mathematical-idea-formation](skills/cangjie-whewell-mathematical-idea-formation/SKILL.md) | 数学基本观念建构 |
+| 8 | [cangjie-whewell-mathematical-reasoning-audit](skills/cangjie-whewell-mathematical-reasoning-audit/SKILL.md) | 数学推理链审计 |
+| 9 | [cangjie-whewell-measurement-scale-design](skills/cangjie-whewell-measurement-scale-design/SKILL.md) | 测量尺度建构 |
+| 10 | [cangjie-whewell-medium-and-observation](skills/cangjie-whewell-medium-and-observation/SKILL.md) | 媒介与感知条件审查 |
+| 11 | [cangjie-whewell-causal-concept-analysis](skills/cangjie-whewell-causal-concept-analysis/SKILL.md) | 因果概念分析 |
+| 12 | [cangjie-whewell-causal-law-induction](skills/cangjie-whewell-causal-law-induction/SKILL.md) | 经验定律归纳与悖论检验 |
+| 13 | [cangjie-whewell-force-matter-operationalization](skills/cangjie-whewell-force-matter-operationalization/SKILL.md) | 力与物质概念操作化 |
+| 14 | [cangjie-whewell-gravitation-evidence-convergence](skills/cangjie-whewell-gravitation-evidence-convergence/SKILL.md) | 多线索汇合验证 |
+| 15 | [cangjie-whewell-polarity-relation-mapping](skills/cangjie-whewell-polarity-relation-mapping/SKILL.md) | 极性关系映射 |
+| 16 | [cangjie-whewell-chemical-affinity-model](skills/cangjie-whewell-chemical-affinity-model/SKILL.md) | 化学亲和力机制建模 |
+| 17 | [cangjie-whewell-substance-atom-model-audit](skills/cangjie-whewell-substance-atom-model-audit/SKILL.md) | 实体与原子模型审计 |
+| 18 | [cangjie-whewell-crystal-symmetry-analysis](skills/cangjie-whewell-crystal-symmetry-analysis/SKILL.md) | 对称性结构分析 |
+| 19 | [cangjie-whewell-natural-classification](skills/cangjie-whewell-natural-classification/SKILL.md) | 自然分类与诊断规则 |
+| 20 | [cangjie-whewell-natural-affinity-relations](skills/cangjie-whewell-natural-affinity-relations/SKILL.md) | 自然亲缘关系判断 |
+| 21 | [cangjie-whewell-life-concept-analysis](skills/cangjie-whewell-life-concept-analysis/SKILL.md) | 生命概念与功能分析 |
+| 22 | [cangjie-whewell-teleology-purpose-audit](skills/cangjie-whewell-teleology-purpose-audit/SKILL.md) | 目的因解释审查 |
+| 23 | [cangjie-whewell-historical-causation-reconstruction](skills/cangjie-whewell-historical-causation-reconstruction/SKILL.md) | 历史因果链重建 |
+| 24 | [cangjie-whewell-uniformity-catastrophe-test](skills/cangjie-whewell-uniformity-catastrophe-test/SKILL.md) | 均变与灾变解释比较 |
+| 25 | [cangjie-whewell-first-cause-inference-boundary](skills/cangjie-whewell-first-cause-inference-boundary/SKILL.md) | 第一因推论边界 |
+
+## 配对关系
+
+| 能力域 | Skill A | Skill B |
+|---|---|---|
+| 思想基础 | `thought-fact-coordination` | `successive-generalization` |
+| 概念语言 | `technical-term-engineering` | `theory-fact-audit` |
+| 知识根据 | `necessary-truth-boundary` | `experience-evidence-calibration` |
+| 数学科学 | `mathematical-idea-formation` | `mathematical-reasoning-audit` |
+| 观察与测量 | `measurement-scale-design` | `medium-and-observation` |
+| 机械科学 | `causal-concept-analysis` | `causal-law-induction` |
+| 力学定律 | `force-matter-operationalization` | `gravitation-evidence-convergence` |
+| 化学关系 | `polarity-relation-mapping` | `chemical-affinity-model` |
+| 结构理论 | `substance-atom-model-audit` | `crystal-symmetry-analysis` |
+| 分类科学 | `natural-classification` | `natural-affinity-relations` |
+| 生命科学 | `life-concept-analysis` | `teleology-purpose-audit` |
+| 历史科学 | `historical-causation-reconstruction` | `uniformity-catastrophe-test` |
+
+**收束 Skill**：`cangjie-whewell-first-cause-inference-boundary`，对应 Book X Chapters IV–V，负责标示经验历史解释与终极根据问题之间的边界。
