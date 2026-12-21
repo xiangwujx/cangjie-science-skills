@@ -5,7 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der Urteilskraft（《判断力批判》）
 source_chapter: Introduction §§ IV–IX; Part II § 61
 tags: [kant, critique-of-judgement, methodology, cangjie, philosophy]
-related_skills: [kant-natural-purpose-organism；kant-mechanism-teleology-coordination]
+related_skills: [cangjie-kant-kant-natural-purpose-organism, cangjie-kant-kant-mechanism-teleology-coordination]
 ---
 
 # 反思判断与合目的性原则
