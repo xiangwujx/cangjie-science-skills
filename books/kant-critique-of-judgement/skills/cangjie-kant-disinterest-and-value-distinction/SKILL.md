@@ -5,7 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der Urteilskraft（《判断力批判》）
 source_chapter: Part I, Analytic of the Beautiful, §§ 1–5, 13–17, 41–42
 tags: [kant, critique-of-judgement, methodology, cangjie, philosophy]
-related_skills: [kant-four-moments-of-taste；kant-beauty-moral-symbol]
+related_skills: [cangjie-kant-kant-four-moments-of-taste, cangjie-kant-kant-beauty-moral-symbol]
 ---
 
 # 无利害性与快适、善的区分
