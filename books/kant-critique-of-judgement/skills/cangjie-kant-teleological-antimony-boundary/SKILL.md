@@ -5,7 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der Urteilskraft（《判断力批判》）
 source_chapter: Part II, §§ 69–78
 tags: [kant, critique-of-judgement, methodology, cangjie, philosophy]
-related_skills: [cangjie-kant-kant-mechanism-teleology-coordination, cangjie-kant-kant-teleology-methodology-final-purpose]
+related_skills: [cangjie-kant-mechanism-teleology-coordination, cangjie-kant-teleology-methodology-final-purpose]
 ---
 
 # 目的论判断的二律背反与解释边界
