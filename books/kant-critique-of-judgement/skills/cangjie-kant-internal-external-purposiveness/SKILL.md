@@ -5,7 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der Urteilskraft（《判断力批判》）
 source_chapter: Part II, §§ 62–68, 82
 tags: [kant, critique-of-judgement, methodology, cangjie, philosophy]
-related_skills: [cangjie-kant-kant-natural-purpose-organism, cangjie-kant-kant-teleology-methodology-final-purpose]
+related_skills: [cangjie-kant-natural-purpose-organism, cangjie-kant-teleology-methodology-final-purpose]
 ---
 
 # 内在与外在合目的性的区分
