@@ -5,7 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der Urteilskraft（《判断力批判》）
 source_chapter: Part I, Analytic of the Beautiful, §§ 6–9, 18–22, 39–40
 tags: [kant, critique-of-judgement, methodology, cangjie, philosophy]
-related_skills: [cangjie-kant-kant-four-moments-of-taste, cangjie-kant-kant-aesthetic-antimony-deduction]
+related_skills: [cangjie-kant-four-moments-of-taste, cangjie-kant-aesthetic-antimony-deduction]
 ---
 
 # 主观普遍性与共同感检验
