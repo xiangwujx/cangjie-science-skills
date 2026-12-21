@@ -86,3 +86,12 @@
 
 首轮共 **17 个 Skill**：13 个康德原著 Skill，4 个跨书目方法论 Skill。原著层覆盖审美判断、崇高、艺术与天才、自然目的、机械论与目的论、目的论推论边界；跨书目层连接惠威尔的概念—事实协调与奥肯的整体—部分分析。
 
+
+
+---
+
+# 第五部书目：A. Rebière《数学与数学家：思考与趣闻》
+
+项目索引：[books/rebiere-mathematics-and-mathematicians/SKILL-INDEX.md](books/rebiere-mathematics-and-mathematicians/SKILL-INDEX.md)
+
+15 个原著主题 Skill，覆盖数学对象、基本概念、证明、数学方法、符号、无穷、应用、测量、概率、教学、数学史、数学哲学、悖论与数学家文化；另有 5 个跨书目 Skill，连接惠威尔、奥肯和康德相关研究。
