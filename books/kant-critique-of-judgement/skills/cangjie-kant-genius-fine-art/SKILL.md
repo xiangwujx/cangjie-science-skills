@@ -5,7 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der Urteilskraft（《判断力批判》）
 source_chapter: Part I, §§ 43–54
 tags: [kant, critique-of-judgement, methodology, cangjie, philosophy]
-related_skills: [cangjie-kant-kant-disinterest-and-value-distinction, cangjie-kant-kant-aesthetic-antimony-deduction]
+related_skills: [cangjie-kant-disinterest-and-value-distinction, cangjie-kant-aesthetic-antimony-deduction]
 ---
 
 # 天才、规则与美的艺术
