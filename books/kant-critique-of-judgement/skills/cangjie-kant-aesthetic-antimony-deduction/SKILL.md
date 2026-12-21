@@ -5,7 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der Urteilskraft（《判断力批判》）
 source_chapter: Part I, General Remark; §§ 30–40, 55–60
 tags: [kant, critique-of-judgement, methodology, cangjie, philosophy]
-related_skills: [kant-subjective-universality-common-sense；kant-reflective-judgment]
+related_skills: [cangjie-kant-kant-subjective-universality-common-sense, cangjie-kant-kant-reflective-judgment]
 ---
 
 # 趣味判断的演绎与二律背反
