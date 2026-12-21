@@ -5,7 +5,7 @@ description: |
 source_book: Immanuel Kant, Kritik der Urteilskraft（《判断力批判》）
 source_chapter: Part I, Analytic of the Beautiful, §§ 1–22
 tags: [kant, critique-of-judgement, methodology, cangjie, philosophy]
-related_skills: [cangjie-kant-kant-disinterest-and-value-distinction, cangjie-kant-kant-subjective-universality-common-sense]
+related_skills: [cangjie-kant-disinterest-and-value-distinction, cangjie-kant-subjective-universality-common-sense]
 ---
 
 # 趣味判断的四个契机分析
