@@ -76,3 +76,13 @@
 | 6 | [analogy-evidence-validity-audit](skills/cross-book/analogy-evidence-validity-audit/SKILL.md) | 类比—证据有效性审计 |
 | 7 | [natural-classification-concept-evolution](skills/cross-book/natural-classification-concept-evolution/SKILL.md) | 自然分类与概念演化 |
 | 8 | [theory-self-correction](skills/cross-book/theory-self-correction/SKILL.md) | 理论体系自我修正 |
+
+
+---
+
+# 第四部书目：康德《判断力批判》
+
+完整索引：[books/kant-critique-of-judgement/SKILL-INDEX.md](books/kant-critique-of-judgement/SKILL-INDEX.md)
+
+首轮共 **16 个 Skill**：12 个康德原著 Skill，4 个跨书目方法论 Skill。原著层覆盖审美判断、崇高、艺术与天才、自然目的、机械论与目的论、目的论推论边界；跨书目层连接惠威尔的概念—事实协调与奥肯的整体—部分分析。
+
