@@ -1,6 +1,6 @@
 # 仓颉 · 科学思想与自然哲学 Skill 库
 
-以威廉·惠威尔《科学思想史》（*History of Scientific Ideas*, 1858）为来源，目前收录三部经典：惠威尔《科学思想史》、奥肯《自然哲学纲要》与康德《判断力批判》。按各书自身结构蒸馏可执行、可配对的研究 Skill。当前共 69 个 Skill：惠威尔书目 25 个，奥肯书目 19 个，原有跨书目方法论 8 个，康德书目及其跨书目方法论 17 个。
+以威廉·惠威尔《科学思想史》（*History of Scientific Ideas*, 1858）为来源，目前收录四部经典：惠威尔《科学思想史》、奥肯《自然哲学纲要》、康德《判断力批判》与 A. Rebière《数学与数学家：思考与趣闻》。按各书自身结构蒸馏可执行、可配对的研究 Skill。当前共 89 个 Skill：既有 69 个，加上 Rebière 书目 15 个原著主题 Skill 与 5 个跨书目 Skill。
 
 - 首轮交付目标：25 个 Skill：12 对互补方法，另有 1 个全书收束性边界 Skill。
 - 格式：RIA++（R 原文/转述、I 方法论骨架、A1 原书应用、A2 触发场景、E 执行、B 边界）。
@@ -49,3 +49,15 @@
 - [来源与质量审计](books/kant-critique-of-judgement/audits/source-and-quality-audit.md)
 
 康德书目首轮含 13 个原著 Skill 与 4 个跨书目 Skill。康德的审美判断、目的论判断与惠威尔、奥肯的理论保持各自边界。
+
+
+## 第五部书目：A. Rebière《数学与数学家：思考与趣闻》
+
+- [书目说明](books/rebiere-mathematics-and-mathematicians/README.md)
+- [理论框架](books/rebiere-mathematics-and-mathematicians/FRAMEWORK.md)
+- [原书结构与版本](books/rebiere-mathematics-and-mathematicians/BOOKS.md)
+- [15 个原著主题 Skill 索引](books/rebiere-mathematics-and-mathematicians/SKILL-INDEX.md)
+- [5 个跨书目 Skill 索引](books/rebiere-mathematics-and-mathematicians/cross-book/SKILL-INDEX.md)
+- [来源与质量审计](books/rebiere-mathematics-and-mathematicians/audits/source-and-quality-audit.md)
+
+Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的数学哲学体系。新建 Skill 均明确区分编者、被引作者、历史材料与当代操作化。
