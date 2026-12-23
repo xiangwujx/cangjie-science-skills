@@ -81,3 +81,14 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 - [来源与质量审计](books/malthus-principle-of-population/audits/source-and-quality-audit.md)
 
 本批次以1798年初版为界，蒸馏10个原著主题 Skill，组成5组配对能力。
+
+
+## 第八部书目：Yoritomo-Tashi《常识及其运用》
+
+- [书目说明](books/yoritomo-common-sense/README.md)
+- [理论框架](books/yoritomo-common-sense/FRAMEWORK.md)
+- [原书结构](books/yoritomo-common-sense/BOOKS.md)
+- [12 个原著主题 Skill 索引](books/yoritomo-common-sense/SKILL-INDEX.md)
+- [来源与质量审计](books/yoritomo-common-sense/audits/quality-audit.md)
+
+本批次以用户上传的 *Common Sense, How to Exercise It* 英文 EPUB 为依据，提炼12个主题 Skill、6组配对能力；对作者归属、寓言材料和规范性判断设置来源边界。
