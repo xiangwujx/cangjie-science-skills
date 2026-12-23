@@ -162,7 +162,18 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 
 - [书目目录](books/plato-laws/README.md)
 - [理论框架](books/plato-laws/FRAMEWORK.md)
-- [12 个 Skill 索引](books/plato-laws/SKILL-INDEX.md)
+- [13 个 Skill 索引](books/plato-laws/SKILL-INDEX.md)
 - [来源与质量审计](books/plato-laws/audits/source-and-quality-audit.md)
 
-本批次依据 Benjamin Jowett 英译本十二卷正文，提炼12个原著主题 Skill、6组配对能力，覆盖立法目的、德性、政体、财产、权力配置、教育、刑罚、宗教、民事规则和法律执行监督。
+本批次依据 Benjamin Jowett 英译本十二卷正文，提炼13个原著主题 Skill、6组配对能力，并设1个收束性执行审计 Skill，覆盖立法目的、德性、政体、财产、权力配置、教育、刑罚、宗教、民事规则和法律执行监督。
+
+
+## 新增书目：柏拉图《泰阿泰德》
+
+- [书目目录](books/plato-theaetetus/README.md)
+- [理论框架](books/plato-theaetetus/FRAMEWORK.md)
+- [原书信息](books/plato-theaetetus/BOOKS.md)
+- [12 个 Skill 索引](books/plato-theaetetus/SKILL-INDEX.md)
+- [来源与质量审计](books/plato-theaetetus/audits/source-and-quality-audit.md)
+
+本批次依据 Benjamin Jowett 英译本对话正文，提炼12个原著主题 Skill、6组配对能力，围绕知识的三种候选定义展开：感知、真判断、真判断加 logos。对话结尾未确立最终定义，保留 aporia。
