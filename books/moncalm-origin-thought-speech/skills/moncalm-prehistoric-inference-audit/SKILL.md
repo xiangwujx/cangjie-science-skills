@@ -33,7 +33,7 @@ tags: [language, thought, cognition, history-of-ideas, concept-analysis]
 4. 检查语义变化、文化差异与竞争词源。
 5. 将结论分为有直接证据、间接支持、探索性假说和不可判定。
 
-**预期产出**：产出：史前推论证据等级表。
+**预期产出**：史前推论证据等级表。
 **判停条件**：缺乏可追溯原始材料时，不将重建写成事实。
 
 ## B — 边界（Boundary）
