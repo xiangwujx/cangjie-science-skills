@@ -195,7 +195,18 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 - [书目目录](books/plato-apology/README.md)
 - [理论框架](books/plato-apology/FRAMEWORK.md)
 - [原书信息与结构](books/plato-apology/BOOKS.md)
-- [14 个 Skill 索引](books/plato-apology/SKILL-INDEX.md)
+- [15 个 Skill 索引](books/plato-apology/SKILL-INDEX.md)
 - [来源与质量审计](books/plato-apology/audits/source-and-quality-audit.md)
 
 本批次依据 F. A. Wolf 编校的1812年拉丁文版（Project Gutenberg #51139）提炼15个主题 Skill，包括7组配对能力及1个收束性问责 Skill。明确区分拉丁译文正文、英文编者导言/逻辑分析与现代操作化。
+
+
+## 新增书目：柏拉图《斐多》
+
+- [书目目录](books/plato-phaedo/README.md)
+- [理论框架](books/plato-phaedo/FRAMEWORK.md)
+- [原书信息与结构](books/plato-phaedo/BOOKS.md)
+- [17 个 Skill 索引](books/plato-phaedo/SKILL-INDEX.md)
+- [来源与质量审计](books/plato-phaedo/audits/source-and-quality-audit.md)
+
+依据 Benjamin Jowett 英译本 *Phaedo*（Project Gutenberg #1658），提炼17个原著主题 Skill，组成8组配对能力并设1个收束性实践审计 Skill，覆盖哲学与死亡、灵魂论证、回忆说、反对意见、因果与理念、假设法、神话及临终实践。
