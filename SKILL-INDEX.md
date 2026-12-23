@@ -113,3 +113,12 @@
 完整索引：[books/yoritomo-common-sense/SKILL-INDEX.md](books/yoritomo-common-sense/SKILL-INDEX.md)
 
 首轮共 **12 个原著主题 Skill**，组成 6 组配对能力，覆盖常识的综合判断结构、幻觉校准、推理、冲动、情感、日常判断、训练、实践行动、经营风险、自我控制、远大志向与反馈修正。以本次上传 EPUB 的十二课为依据。
+
+
+---
+
+# 第九部书目：Edgar Saltus《祛魅哲学》（1885）
+
+完整索引：[books/saltus-philosophy-disenchantment/SKILL-INDEX.md](books/saltus-philosophy-disenchantment/SKILL-INDEX.md)
+
+首轮共 **12 个原著主题 Skill**，组成6组配对能力，覆盖悲观主义思想谱系、叔本华体系、意志与欲望、形而上学边界、审美沉思、幸福、哈特曼无意识哲学、终止与解脱、乐观/悲观比较、文明进步及二手哲学来源审计。特别标明萨尔图斯为二手介绍者，需回到叔本华和哈特曼原著核验。
