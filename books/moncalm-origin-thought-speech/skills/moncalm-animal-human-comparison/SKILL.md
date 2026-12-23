@@ -33,7 +33,7 @@ tags: [language, thought, cognition, history-of-ideas, concept-analysis]
 4. 检查训练效应、观察偏差及替代解释。
 5. 仅在证据支持范围内陈述连续性或差异。
 
-**预期产出**：产出：比较证据矩阵。
+**预期产出**：比较证据矩阵。
 **判停条件**：证据只支持行为差异时，不升级为心智本质差异。
 
 ## B — 边界（Boundary）
