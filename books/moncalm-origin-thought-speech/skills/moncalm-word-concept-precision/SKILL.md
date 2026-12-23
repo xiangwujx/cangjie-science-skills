@@ -33,7 +33,7 @@ tags: [language, thought, cognition, history-of-ideas, concept-analysis]
 4. 用正例、反例和边界案例检验定义。
 5. 建立术语表，并保留定义修订记录。
 
-**预期产出**：产出：概念词典与歧义清单。
+**预期产出**：概念词典与歧义清单。
 **判停条件**：参与者对研究对象本身仍有分歧时，先处理对象分歧，不强行统一词语。
 
 ## B — 边界（Boundary）
