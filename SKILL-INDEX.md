@@ -122,3 +122,12 @@
 完整索引：[books/saltus-philosophy-disenchantment/SKILL-INDEX.md](books/saltus-philosophy-disenchantment/SKILL-INDEX.md)
 
 首轮共 **12 个原著主题 Skill**，组成6组配对能力，覆盖悲观主义思想谱系、叔本华体系、意志与欲望、形而上学边界、审美沉思、幸福、哈特曼无意识哲学、终止与解脱、乐观/悲观比较、文明进步及二手哲学来源审计。特别标明萨尔图斯为二手介绍者，需回到叔本华和哈特曼原著核验。
+
+
+---
+
+# 第十部书目：Isaac Newton《自然哲学的数学原理》
+
+完整索引：[books/newton-principia/SKILL-INDEX.md](books/newton-principia/SKILL-INDEX.md)
+
+首轮共 **14 个原著主题 Skill**，组成7组配对能力，覆盖定义与公理、数学证明、运动定律、时空概念、中心力与轨道、摄动、阻力介质、现象证据、普遍引力、推理规则、数学模型验证、理想化边界及自然哲学与形而上学区分。
