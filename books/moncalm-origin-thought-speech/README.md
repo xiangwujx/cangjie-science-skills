@@ -15,3 +15,5 @@
 
 ## Skill 数量
 首轮 8 个原著主题 Skill，4 组互补配对。
+
+- [来源与质量审计](audits/source-and-quality-audit.md)
