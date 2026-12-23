@@ -92,3 +92,14 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 - [来源与质量审计](books/yoritomo-common-sense/audits/quality-audit.md)
 
 本批次以用户上传的 *Common Sense, How to Exercise It* 英文 EPUB 为依据，提炼12个主题 Skill、6组配对能力；对作者归属、寓言材料和规范性判断设置来源边界。
+
+
+## 第九部书目：Edgar Saltus《祛魅哲学》（1885）
+
+- [书目说明](books/saltus-philosophy-disenchantment/README.md)
+- [理论框架](books/saltus-philosophy-disenchantment/FRAMEWORK.md)
+- [原书结构](books/saltus-philosophy-disenchantment/BOOKS.md)
+- [12个主题 Skill 索引](books/saltus-philosophy-disenchantment/SKILL-INDEX.md)
+- [来源与质量审计](books/saltus-philosophy-disenchantment/audits/quality-audit.md)
+
+本批次以用户上传的英文 EPUB 为依据，提炼12个主题 Skill、6组配对能力；明确区分萨尔图斯的二手介绍、叔本华/哈特曼的理论主张及当代分析操作化。
