@@ -104,3 +104,12 @@
 完整索引：[books/malthus-principle-of-population/SKILL-INDEX.md](books/malthus-principle-of-population/SKILL-INDEX.md)
 
 首轮共10个原著主题 Skill，5组配对能力，覆盖人口—资源约束、增长模型、人口调节、人口统计、历史因果、贫困政策、社会进步、财富分配、人性与理论修正。
+
+
+---
+
+# 第八部书目：Yoritomo-Tashi《常识及其运用》
+
+完整索引：[books/yoritomo-common-sense/SKILL-INDEX.md](books/yoritomo-common-sense/SKILL-INDEX.md)
+
+首轮共 **12 个原著主题 Skill**，组成 6 组配对能力，覆盖常识的综合判断结构、幻觉校准、推理、冲动、情感、日常判断、训练、实践行动、经营风险、自我控制、远大志向与反馈修正。以本次上传 EPUB 的十二课为依据。
