@@ -142,3 +142,12 @@
 - [四作者方法论比较](cross-book/four-author/COMPARISON.md)
 - [四作者研究框架](cross-book/four-author/FRAMEWORK.md)
 - [相关 Skills 调用索引](cross-book/four-author/SKILL-MAP.md)
+
+
+---
+
+# 第十一部书目：Edward Sapir《语言：言语研究导论》
+
+完整索引：[books/sapir-language-speech/SKILL-INDEX.md](books/sapir-language-speech/SKILL-INDEX.md)
+
+首轮共 **12 个原著主题 Skill**，组成6组配对能力，覆盖语言的社会符号系统、语言与思维、语音结构、语法形式与概念、语言类型、历史漂移、语音规律与类推、语言接触、语言—种族—文化边界、文学形式及多层研究整合。明确保留1921年原书的历史边界。
