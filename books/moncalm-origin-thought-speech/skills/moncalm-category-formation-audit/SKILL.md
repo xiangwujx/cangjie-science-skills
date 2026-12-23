@@ -33,7 +33,7 @@ tags: [language, thought, cognition, history-of-ideas, concept-analysis]
 4. 检查从一种论证层次跳到另一层次的推理。
 5. 输出各层结论及其独立证据要求。
 
-**预期产出**：产出：范畴论证层次图。
+**预期产出**：范畴论证层次图。
 **判停条件**：无法核实二手转述出处时，不把它当作康德原话。
 
 ## B — 边界（Boundary）
