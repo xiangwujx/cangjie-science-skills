@@ -210,3 +210,13 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 - [来源与质量审计](books/plato-phaedo/audits/source-and-quality-audit.md)
 
 依据 Benjamin Jowett 英译本 *Phaedo*（Project Gutenberg #1658），提炼17个原著主题 Skill，组成8组配对能力并设1个收束性实践审计 Skill，覆盖哲学与死亡、灵魂论证、回忆说、反对意见、因果与理念、假设法、神话及临终实践。
+
+## 新增书目：斯宾诺莎《伦理学》
+
+- [书目说明](books/spinoza-ethics/README.md)
+- [理论框架](books/spinoza-ethics/FRAMEWORK.md)
+- [原书结构与版本说明](books/spinoza-ethics/BOOKS.md)
+- [17 个主题 Skill 索引](books/spinoza-ethics/SKILL-INDEX.md)
+- [来源与质量审计](books/spinoza-ethics/audits/source-and-quality-audit.md)
+
+本批次依据 Project Gutenberg #15497 的荷兰文译本（Nico van Suchtelen 译、导、注）提炼17个主题 Skill，组成8组配对能力并设1个全书结构审计 Skill。严格区分《伦理学》五部分正文、《知性改进论》引论性译文与译者前言；中文内容为依据荷兰文译文的概念性转述，不冒充拉丁文原文校勘。
