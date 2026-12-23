@@ -33,7 +33,7 @@ tags: [language, thought, cognition, history-of-ideas, concept-analysis]
 4. 比较多种解释并寻找反例。
 5. 区分原始语义、历史功能与现代读者赋予的意义。
 
-**预期产出**：产出：文本—语境—解释三栏表。
+**预期产出**：文本—语境—解释三栏表。
 **判停条件**：缺少语境资料时，保留多种解释，不作唯一化断言。
 
 ## B — 边界（Boundary）
