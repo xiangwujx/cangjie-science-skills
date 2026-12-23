@@ -123,3 +123,14 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 - [相关 Skills 调用索引](cross-book/four-author/SKILL-MAP.md)
 
 本层比较结构发现、判断审查、概念与证据确证、数学建模与演绎四种能力；保留四位作者的理论差异，不将其合并为单一哲学体系。
+
+
+## 第十一部书目：Edward Sapir《语言：言语研究导论》
+
+- [书目说明](books/sapir-language-speech/README.md)
+- [理论框架](books/sapir-language-speech/FRAMEWORK.md)
+- [原书结构](books/sapir-language-speech/BOOKS.md)
+- [12 个主题 Skill 索引](books/sapir-language-speech/SKILL-INDEX.md)
+- [来源与质量审计](books/sapir-language-speech/audits/source-and-quality-audit.md)
+
+本批次依据用户上传的1921年英文 EPUB，提炼12个原著主题 Skill、6组配对能力；重点覆盖语言的社会符号属性、语言与思维、语音语法结构、语言类型、历史漂移、语音规律、接触借用、语言与文化及文学。明确标注时代语境，避免强语言决定论和种族本质主义。
