@@ -33,7 +33,7 @@ tags: [language, thought, cognition, history-of-ideas, concept-analysis]
 4. 同时列出借词、接触、平行演化等替代解释。
 5. 将历史结论限制在证据能够支持的层级。
 
-**预期产出**：产出：语言史证据链。
+**预期产出**：语言史证据链。
 **判停条件**：仅有词汇相似而缺乏系统对应时，不断言共同祖语。
 
 ## B — 边界（Boundary）
