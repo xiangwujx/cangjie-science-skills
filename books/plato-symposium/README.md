@@ -4,7 +4,7 @@
 
 - [理论框架](FRAMEWORK.md)
 - [原书信息](BOOKS.md)
-- [13个 Skill 索引](SKILL-INDEX.md)
+- [14个 Skill 索引](SKILL-INDEX.md)
 - [来源与质量审计](audits/source-and-quality-audit.md)
 
 核心问题：爱欲求什么？爱如何由对个别美的追求，引向美、善、生成、不朽与智慧？
