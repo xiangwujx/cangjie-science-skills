@@ -4,7 +4,7 @@
 
 - [理论框架](FRAMEWORK.md)
 - [原书信息与结构](BOOKS.md)
-- [14 个 Skill 索引](SKILL-INDEX.md)
+- [15 个 Skill 索引](SKILL-INDEX.md)
 - [来源与质量审计](audits/source-and-quality-audit.md)
 
 核心研究问题：苏格拉底如何以真实、反诘、德性与公民正直回应正式控告和长期社会成见？
