@@ -160,3 +160,12 @@
 完整索引：[books/westermarck-origin-moral-ideas/SKILL-INDEX.md](books/westermarck-origin-moral-ideas/SKILL-INDEX.md)
 
 首轮共 **16 个原著主题 Skill**、8组配对能力，覆盖道德情感、道德概念、习俗法律、责任与动机、跨文化比较、利他、财产诚信、家庭性规范、宗教道德及道德演化论证据审计。核心边界：道德观念的起源解释不能直接证明规范正当性。
+
+
+---
+
+# 柏拉图《理想国》
+
+完整索引：[books/plato-republic/SKILL-INDEX.md](books/plato-republic/SKILL-INDEX.md)
+
+首轮共 **16 个原著主题 Skill**，组成8组配对能力，覆盖正义定义与动机、城邦—灵魂结构、灵魂三分、教育与文化塑造、哲学家统治者、知识与意见、善的理念、洞穴寓言、数学与辩证法、政体演变、人格欲望、正义与幸福、艺术模仿及选择责任。依据 Jowett 英译本十卷正文，译者导论不混同于柏拉图原文。
