@@ -71,3 +71,13 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 - [8 个 Skill 索引](books/moncalm-origin-thought-speech/SKILL-INDEX.md)
 
 本批次以思想—语言关系、认知环节、比较认知、史前推论、语言历史、神话隐喻、认识范畴与术语精确性为主题，包含 4 组配对 Skill。
+
+## 第七部书目：T. R. 马尔萨斯《人口原理》（1798年第一版）
+
+- [书目说明](books/malthus-principle-of-population/README.md)
+- [理论框架](books/malthus-principle-of-population/FRAMEWORK.md)
+- [章节结构](books/malthus-principle-of-population/BOOKS.md)
+- [10 个原著主题 Skill 索引](books/malthus-principle-of-population/SKILL-INDEX.md)
+- [来源与质量审计](books/malthus-principle-of-population/audits/source-and-quality-audit.md)
+
+本批次以1798年初版为界，蒸馏10个原著主题 Skill，组成5组配对能力。
