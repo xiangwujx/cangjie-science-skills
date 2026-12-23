@@ -48,7 +48,7 @@
 - [17 个 Skill 索引](books/kant-critique-of-judgement/SKILL-INDEX.md)
 - [来源与质量审计](books/kant-critique-of-judgement/audits/source-and-quality-audit.md)
 
-康德书目首轮含 13 个原著 Skill 与 4 个跨书目 Skill。康德的审美判断、目的论判断与惠威尔、奥肯的理论保持各自边界。
+康德书目首轮含 14 个原著 Skill 与 4 个跨书目 Skill。康德的审美判断、目的论判断与惠威尔、奥肯的理论保持各自边界。
 
 
 ## 第五部书目：A. Rebière《数学与数学家：思考与趣闻》
@@ -133,7 +133,7 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 - [12 个主题 Skill 索引](books/sapir-language-speech/SKILL-INDEX.md)
 - [来源与质量审计](books/sapir-language-speech/audits/source-and-quality-audit.md)
 
-本批次依据用户上传的1921年英文 EPUB，提炼13个原著主题 Skill、6组配对能力，并设1个收束性执行审计 Skill；重点覆盖语言的社会符号属性、语言与思维、语音语法结构、语言类型、历史漂移、语音规律、接触借用、语言与文化及文学。明确标注时代语境，避免强语言决定论和种族本质主义。
+本批次依据用户上传的1921年英文 EPUB，提炼14个原著主题 Skill、6组配对能力，并设1个收束性执行审计 Skill；重点覆盖语言的社会符号属性、语言与思维、语音语法结构、语言类型、历史漂移、语音规律、接触借用、语言与文化及文学。明确标注时代语境，避免强语言决定论和种族本质主义。
 
 
 ## 新增书目：韦斯特马克《道德观念的起源与演变》
@@ -162,10 +162,10 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 
 - [书目目录](books/plato-laws/README.md)
 - [理论框架](books/plato-laws/FRAMEWORK.md)
-- [13 个 Skill 索引](books/plato-laws/SKILL-INDEX.md)
+- [14 个 Skill 索引](books/plato-laws/SKILL-INDEX.md)
 - [来源与质量审计](books/plato-laws/audits/source-and-quality-audit.md)
 
-本批次依据 Benjamin Jowett 英译本十二卷正文，提炼13个原著主题 Skill、6组配对能力，并设1个收束性执行审计 Skill，覆盖立法目的、德性、政体、财产、权力配置、教育、刑罚、宗教、民事规则和法律执行监督。
+本批次依据 Benjamin Jowett 英译本十二卷正文，提炼14个原著主题 Skill、6组配对能力，并设1个收束性执行审计 Skill，覆盖立法目的、德性、政体、财产、权力配置、教育、刑罚、宗教、民事规则和法律执行监督。
 
 
 ## 新增书目：柏拉图《泰阿泰德》
@@ -176,7 +176,7 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 - [12 个 Skill 索引](books/plato-theaetetus/SKILL-INDEX.md)
 - [来源与质量审计](books/plato-theaetetus/audits/source-and-quality-audit.md)
 
-本批次依据 Benjamin Jowett 英译本对话正文，提炼13个原著主题 Skill、6组配对能力，并设1个收束性 aporia 审计 Skill，围绕知识的三种候选定义展开：感知、真判断、真判断加 logos。对话结尾未确立最终定义，保留 aporia。
+本批次依据 Benjamin Jowett 英译本对话正文，提炼14个原著主题 Skill、6组配对能力，并设1个收束性 aporia 审计 Skill，围绕知识的三种候选定义展开：感知、真判断、真判断加 logos。对话结尾未确立最终定义，保留 aporia。
 
 
 ## 新增书目：柏拉图《会饮篇》
@@ -184,7 +184,7 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 - [书目目录](books/plato-symposium/README.md)
 - [理论框架](books/plato-symposium/FRAMEWORK.md)
 - [原书信息](books/plato-symposium/BOOKS.md)
-- [13个 Skill 索引](books/plato-symposium/SKILL-INDEX.md)
+- [14个 Skill 索引](books/plato-symposium/SKILL-INDEX.md)
 - [来源与质量审计](books/plato-symposium/audits/source-and-quality-audit.md)
 
-依据 Benjamin Jowett 英译本对话正文，提炼13个原著主题 Skill。核心研究线索为爱欲如何由匮乏出发，指向美、善、生成、不朽与智慧。
+依据 Benjamin Jowett 英译本对话正文，提炼14个原著主题 Skill。核心研究线索为爱欲如何由匮乏出发，指向美、善、生成、不朽与智慧。
