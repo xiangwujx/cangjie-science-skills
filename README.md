@@ -114,3 +114,12 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 - [来源与质量审计](books/newton-principia/audits/quality-audit.md)
 
 本批次依据用户上传的拉丁文 EPUB，提炼14个主题 Skill、7组配对能力；严格区分数学证明、经验支持、模型理想化与形而上学推论。
+
+
+## 四作者跨书目研究：牛顿—惠威尔—康德—奥肯
+
+- [四作者方法论比较](cross-book/four-author/COMPARISON.md)
+- [四作者研究框架](cross-book/four-author/FRAMEWORK.md)
+- [相关 Skills 调用索引](cross-book/four-author/SKILL-MAP.md)
+
+本层比较结构发现、判断审查、概念与证据确证、数学建模与演绎四种能力；保留四位作者的理论差异，不将其合并为单一哲学体系。
