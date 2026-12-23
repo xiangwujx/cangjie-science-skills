@@ -187,3 +187,12 @@
 完整索引：[books/plato-theaetetus/SKILL-INDEX.md](books/plato-theaetetus/SKILL-INDEX.md)
 
 首轮共 **13 个原著主题 Skill**，组成6组配对能力，另设1个收束性 aporia 审计 Skill，覆盖定义生成、感知与知识、相对主义、流变论、感知错误、灵魂共同判断、记忆模型、知识持有与调用、真判断、专家说服及 logos 解释。依据 Benjamin Jowett 英译本对话正文；第三种候选定义未被确立，结尾保持未决。
+
+
+---
+
+# 柏拉图《会饮篇》
+
+完整索引：[books/plato-symposium/SKILL-INDEX.md](books/plato-symposium/SKILL-INDEX.md)
+
+首轮提炼13个原著主题 Skill，覆盖宴会叙事、多发言者观点比较、爱欲定义、德性动机、爱的规范类型、跨领域类比、完整性神话、修辞审查、爱作为中介、生成与不朽、美的阶梯、哲学求知和人格实践。
