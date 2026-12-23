@@ -134,3 +134,14 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 - [来源与质量审计](books/sapir-language-speech/audits/source-and-quality-audit.md)
 
 本批次依据用户上传的1921年英文 EPUB，提炼12个原著主题 Skill、6组配对能力；重点覆盖语言的社会符号属性、语言与思维、语音语法结构、语言类型、历史漂移、语音规律、接触借用、语言与文化及文学。明确标注时代语境，避免强语言决定论和种族本质主义。
+
+
+## 新增书目：韦斯特马克《道德观念的起源与演变》
+
+- [书目目录](books/westermarck-origin-moral-ideas/README.md)
+- [理论框架](books/westermarck-origin-moral-ideas/FRAMEWORK.md)
+- [原书结构与版本说明](books/westermarck-origin-moral-ideas/BOOKS.md)
+- [16 个 Skill 索引](books/westermarck-origin-moral-ideas/SKILL-INDEX.md)
+- [来源与质量审计](books/westermarck-origin-moral-ideas/audits/source-and-quality-audit.md)
+
+本批次围绕道德情感、道德概念、习俗法律、责任归属、跨文化比较、利他情感、财产诚信、家庭性规范和宗教道德等主题，提炼16个原著主题 Skill。特别区分道德发生学、社会历史解释与规范正当性。
