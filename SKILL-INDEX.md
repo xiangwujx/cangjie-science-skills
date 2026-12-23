@@ -95,3 +95,12 @@
 项目索引：[books/rebiere-mathematics-and-mathematicians/SKILL-INDEX.md](books/rebiere-mathematics-and-mathematicians/SKILL-INDEX.md)
 
 15 个原著主题 Skill，覆盖数学对象、基本概念、证明、数学方法、符号、无穷、应用、测量、概率、教学、数学史、数学哲学、悖论与数学家文化；另有 5 个跨书目 Skill，连接惠威尔、奥肯和康德相关研究。
+
+
+---
+
+# 第七部书目：T. R. 马尔萨斯《人口原理》（1798年第一版）
+
+完整索引：[books/malthus-principle-of-population/SKILL-INDEX.md](books/malthus-principle-of-population/SKILL-INDEX.md)
+
+首轮共10个原著主题 Skill，5组配对能力，覆盖人口—资源约束、增长模型、人口调节、人口统计、历史因果、贫困政策、社会进步、财富分配、人性与理论修正。
