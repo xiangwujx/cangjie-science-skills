@@ -145,3 +145,14 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 - [来源与质量审计](books/westermarck-origin-moral-ideas/audits/source-and-quality-audit.md)
 
 本批次围绕道德情感、道德概念、习俗法律、责任归属、跨文化比较、利他情感、财产诚信、家庭性规范和宗教道德等主题，提炼16个原著主题 Skill。特别区分道德发生学、社会历史解释与规范正当性。
+
+
+## 新增书目：柏拉图《理想国》
+
+- [书目目录](books/plato-republic/README.md)
+- [理论框架](books/plato-republic/FRAMEWORK.md)
+- [原书结构与版本说明](books/plato-republic/BOOKS.md)
+- [16 个 Skill 索引](books/plato-republic/SKILL-INDEX.md)
+- [来源与质量审计](books/plato-republic/audits/source-and-quality-audit.md)
+
+本批次依据用户上传的 Benjamin Jowett 英译 EPUB 正文十卷，提炼16个主题 Skill、8组配对能力，覆盖正义、城邦与灵魂、教育、知识、善的理念、洞穴寓言、政体演变、幸福、艺术与责任。严格区分柏拉图对话正文、译者导论、思想实验与经验事实。
