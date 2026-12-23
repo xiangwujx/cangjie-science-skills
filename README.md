@@ -176,4 +176,4 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 - [12 个 Skill 索引](books/plato-theaetetus/SKILL-INDEX.md)
 - [来源与质量审计](books/plato-theaetetus/audits/source-and-quality-audit.md)
 
-本批次依据 Benjamin Jowett 英译本对话正文，提炼12个原著主题 Skill、6组配对能力，围绕知识的三种候选定义展开：感知、真判断、真判断加 logos。对话结尾未确立最终定义，保留 aporia。
+本批次依据 Benjamin Jowett 英译本对话正文，提炼13个原著主题 Skill、6组配对能力，并设1个收束性 aporia 审计 Skill，围绕知识的三种候选定义展开：感知、真判断、真判断加 logos。对话结尾未确立最终定义，保留 aporia。
