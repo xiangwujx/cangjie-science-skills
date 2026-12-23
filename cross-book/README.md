@@ -32,3 +32,14 @@
 - Oken, Lorenz. *Elements of Physiophilosophy*, trans. Alfred Tulk, Ray Society, 1847. Project Gutenberg #49196. 原著体系首版写于 1810 年。
 
 本目录的 R 段以中文转述为主，不伪装成逐字引文。章节定位用于追溯思想来源，不代表每一项现代执行流程都由作者本人提出。
+
+
+## 四作者扩展层：牛顿—惠威尔—康德—奥肯
+
+在原有惠威尔—奥肯跨书目层基础上，增加牛顿与康德，形成四种方法能力的比较接口：结构发现、判断审查、概念与证据确证、数学建模与演绎。
+
+- [四作者方法论比较](four-author/COMPARISON.md)
+- [四作者研究框架](four-author/FRAMEWORK.md)
+- [相关 Skills 调用索引](four-author/SKILL-MAP.md)
+
+此扩展层为方法论比较，不表示四位作者共享同一认识论或自然哲学立场。
