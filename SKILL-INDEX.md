@@ -151,3 +151,12 @@
 完整索引：[books/sapir-language-speech/SKILL-INDEX.md](books/sapir-language-speech/SKILL-INDEX.md)
 
 首轮共 **12 个原著主题 Skill**，组成6组配对能力，覆盖语言的社会符号系统、语言与思维、语音结构、语法形式与概念、语言类型、历史漂移、语音规律与类推、语言接触、语言—种族—文化边界、文学形式及多层研究整合。明确保留1921年原书的历史边界。
+
+
+---
+
+# 韦斯特马克《道德观念的起源与演变》
+
+完整索引：[books/westermarck-origin-moral-ideas/SKILL-INDEX.md](books/westermarck-origin-moral-ideas/SKILL-INDEX.md)
+
+首轮共 **16 个原著主题 Skill**、8组配对能力，覆盖道德情感、道德概念、习俗法律、责任与动机、跨文化比较、利他、财产诚信、家庭性规范、宗教道德及道德演化论证据审计。核心边界：道德观念的起源解释不能直接证明规范正当性。
