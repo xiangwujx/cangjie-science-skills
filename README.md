@@ -14,6 +14,31 @@
 - [配对审计](audits/skill-pairing.md)
 - [质量审计](audits/quality-audit.md)
 
+## 书目总表
+
+| # | 书目 | Skill 数 | 目录 |
+|---|---|---|---|
+| 1 | 惠威尔《科学思想史》（归纳科学史） | 25 张 | `skills/cangjie-whewell-*/`（早期扁平布局） |
+| 2 | 洛伦兹·奥肯《自然哲学纲要》 | 19 张 | `skills/oken-*/`（早期扁平布局；书目框架在 `books/oken-physiophilosophy/`，尚未单独出卡） |
+| 3 | 牛顿《自然哲学的数学原理》 | 14 张 | `books/newton-principia/` |
+| 4 | 康德《判断力批判》 | 13 张 + 跨书 4 | `books/kant-critique-of-judgement/` |
+| 5 | T. R. 马尔萨斯《人口原理》 | 10 张 | `books/malthus-principle-of-population/` |
+| 6 | A. Rebière《数学与数学家：思考与趣闻》 | 15 张 + 跨书 5 | `books/rebiere-mathematics-and-mathematicians/` |
+| 7 | M. Moncalm《思想与语言的起源》 | 8 张 | `books/moncalm-origin-thought-speech/` |
+| 8 | 萨丕尔《语言：言语研究导论》 | 12 张 | `books/sapir-language-speech/` |
+| 9 | 斯宾诺莎《伦理学》 | 17 张 | `books/spinoza-ethics/` |
+| 10 | 韦斯特马克《道德观念的起源与演变》 | 16 张 | `books/westermarck-origin-moral-ideas/` |
+| 11 | Edgar Saltus《祛魅哲学》 | 12 张 | `books/saltus-philosophy-disenchantment/` |
+| 12 | Yoritomo-Tashi《常识及其运用》 | 12 张 | `books/yoritomo-common-sense/` |
+| 13 | 柏拉图《理想国》 | 16 张 | `books/plato-republic/` |
+| 14 | 柏拉图《法律篇》 | 13 张 | `books/plato-laws/` |
+| 15 | 柏拉图《苏格拉底的申辩》 | 15 张 | `books/plato-apology/` |
+| 16 | 柏拉图《斐多》 | 17 张 | `books/plato-phaedo/` |
+| 17 | 柏拉图《会饮篇》 | 14 张 | `books/plato-symposium/` |
+| 18 | 柏拉图《泰阿泰德》 | 13 张 | `books/plato-theaetetus/` |
+
+**18 个书目槽位，共 278 个 Skill**（含 `skills/` 与 `books/` 两套布局：惠威尔、奥肯为早期扁平布局，其余书为 `books/<书>/skills/<卡>/`；跨书目卡另计于各书 `cross-book/`）。本表口径按磁盘实文件核对（2026-12-23）。
+
 ## 使用
 将 `skills/` 下的独立 Skill 目录复制到 WorkBuddy 的 skills 目录。仓库不重新分发整本 EPUB。
 
