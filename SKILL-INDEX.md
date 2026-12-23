@@ -196,3 +196,12 @@
 完整索引：[books/plato-symposium/SKILL-INDEX.md](books/plato-symposium/SKILL-INDEX.md)
 
 首轮提炼14个原著主题 Skill，覆盖宴会叙事、多发言者观点比较、爱欲定义、德性动机、爱的规范类型、跨领域类比、完整性神话、修辞审查、爱作为中介、生成与不朽、美的阶梯、哲学求知和人格实践。
+
+
+---
+
+# 柏拉图《苏格拉底的申辩》
+
+完整索引：[books/plato-apology/SKILL-INDEX.md](books/plato-apology/SKILL-INDEX.md)
+
+首轮共 **14 个原著主题 Skill**，组成7组互补能力，另设1个收束性问责 Skill，覆盖真实辩护、旧指控与正式控告、公共意见、神谕与人的有限智慧、反诘、控告检验、教育责任、虔敬、德性优先、公共劝诫、公民正直、司法修辞、处罚衡量与死亡不确定性。依据 F. A. Wolf 编校的1812年拉丁文版；英文编者说明与正文严格区分。
