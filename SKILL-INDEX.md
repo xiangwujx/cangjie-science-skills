@@ -205,3 +205,12 @@
 完整索引：[books/plato-apology/SKILL-INDEX.md](books/plato-apology/SKILL-INDEX.md)
 
 首轮共 **15 个原著主题 Skill**，组成7组配对能力，另设1个收束性问责 Skill，覆盖真实辩护、旧指控与正式控告、公共意见、神谕与人的有限智慧、反诘、控告检验、教育责任、虔敬、德性优先、公共劝诫、公民正直、司法修辞、处罚衡量与死亡不确定性。依据 F. A. Wolf 编校的1812年拉丁文版；英文编者说明与正文严格区分。
+
+
+---
+
+# 柏拉图《斐多》
+
+完整索引：[books/plato-phaedo/SKILL-INDEX.md](books/plato-phaedo/SKILL-INDEX.md)
+
+首轮共 **17 个原著主题 Skill**，组成8组配对能力，另设1个收束性实践审计 Skill，覆盖哲学与死亡、生命与神的照管、德性净化、相反者循环生成、回忆说、灵魂亲缘论、灵魂与身体、反对意见、和谐说、织工比喻、厌理症、原因解释、第二次航行、理念分有、相反属性、死后神话与临终见证。依据 Benjamin Jowett 英译本 *Phaedo*（Project Gutenberg #1658），严格区分译者导论、对话正文与现代操作化。
