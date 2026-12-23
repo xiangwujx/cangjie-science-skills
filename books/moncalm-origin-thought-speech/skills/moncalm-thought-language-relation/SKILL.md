@@ -33,7 +33,7 @@ tags: [language, thought, cognition, history-of-ideas, concept-analysis]
 4. 寻找非语言认知或语言影响认知的反向证据。
 5. 输出分层结论，避免用单一命题覆盖所有层次。
 
-**预期产出**：产出：思想—语言功能矩阵。
+**预期产出**：思想—语言功能矩阵。
 **判停条件**：若“思想”或“语言”未定义，先澄清概念。
 
 ## B — 边界（Boundary）
