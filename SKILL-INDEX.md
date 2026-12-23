@@ -131,3 +131,14 @@
 完整索引：[books/newton-principia/SKILL-INDEX.md](books/newton-principia/SKILL-INDEX.md)
 
 首轮共 **14 个原著主题 Skill**，组成7组配对能力，覆盖定义与公理、数学证明、运动定律、时空概念、中心力与轨道、摄动、阻力介质、现象证据、普遍引力、推理规则、数学模型验证、理想化边界及自然哲学与形而上学区分。
+
+
+---
+
+# 四作者跨书目研究：牛顿—惠威尔—康德—奥肯
+
+本层为跨书目比较与方法论接口文档，不将四位作者的原著 Skill 合并。
+
+- [四作者方法论比较](cross-book/four-author/COMPARISON.md)
+- [四作者研究框架](cross-book/four-author/FRAMEWORK.md)
+- [相关 Skills 调用索引](cross-book/four-author/SKILL-MAP.md)
