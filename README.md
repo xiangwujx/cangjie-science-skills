@@ -103,3 +103,14 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 - [来源与质量审计](books/saltus-philosophy-disenchantment/audits/quality-audit.md)
 
 本批次以用户上传的英文 EPUB 为依据，提炼12个主题 Skill、6组配对能力；明确区分萨尔图斯的二手介绍、叔本华/哈特曼的理论主张及当代分析操作化。
+
+
+## 第十部书目：Isaac Newton《自然哲学的数学原理》
+
+- [书目说明](books/newton-principia/README.md)
+- [理论框架](books/newton-principia/FRAMEWORK.md)
+- [原书结构与版本](books/newton-principia/BOOKS.md)
+- [14 个主题 Skill 索引](books/newton-principia/SKILL-INDEX.md)
+- [来源与质量审计](books/newton-principia/audits/quality-audit.md)
+
+本批次依据用户上传的拉丁文 EPUB，提炼14个主题 Skill、7组配对能力；严格区分数学证明、经验支持、模型理想化与形而上学推论。
