@@ -156,3 +156,13 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 - [来源与质量审计](books/plato-republic/audits/source-and-quality-audit.md)
 
 本批次依据用户上传的 Benjamin Jowett 英译 EPUB 正文十卷，提炼16个主题 Skill、8组配对能力，覆盖正义、城邦与灵魂、教育、知识、善的理念、洞穴寓言、政体演变、幸福、艺术与责任。严格区分柏拉图对话正文、译者导论、思想实验与经验事实。
+
+
+## 新增书目：柏拉图《法律篇》
+
+- [书目目录](books/plato-laws/README.md)
+- [理论框架](books/plato-laws/FRAMEWORK.md)
+- [12 个 Skill 索引](books/plato-laws/SKILL-INDEX.md)
+- [来源与质量审计](books/plato-laws/audits/source-and-quality-audit.md)
+
+本批次依据 Benjamin Jowett 英译本十二卷正文，提炼12个原著主题 Skill、6组配对能力，覆盖立法目的、德性、政体、财产、权力配置、教育、刑罚、宗教、民事规则和法律执行监督。
