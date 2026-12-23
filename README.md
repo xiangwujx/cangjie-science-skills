@@ -162,7 +162,7 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 
 - [书目目录](books/plato-laws/README.md)
 - [理论框架](books/plato-laws/FRAMEWORK.md)
-- [14 个 Skill 索引](books/plato-laws/SKILL-INDEX.md)
+- [15 个 Skill 索引](books/plato-laws/SKILL-INDEX.md)
 - [来源与质量审计](books/plato-laws/audits/source-and-quality-audit.md)
 
 本批次依据 Benjamin Jowett 英译本十二卷正文，提炼14个原著主题 Skill、6组配对能力，并设1个收束性执行审计 Skill，覆盖立法目的、德性、政体、财产、权力配置、教育、刑罚、宗教、民事规则和法律执行监督。
@@ -198,4 +198,4 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 - [14 个 Skill 索引](books/plato-apology/SKILL-INDEX.md)
 - [来源与质量审计](books/plato-apology/audits/source-and-quality-audit.md)
 
-本批次依据 F. A. Wolf 编校的1812年拉丁文版（Project Gutenberg #51139）提炼14个主题 Skill、7组配对能力及1个收束性问责 Skill。明确区分拉丁译文正文、英文编者导言/逻辑分析与现代操作化。
+本批次依据 F. A. Wolf 编校的1812年拉丁文版（Project Gutenberg #51139）提炼15个主题 Skill，包括7组配对能力及1个收束性问责 Skill。明确区分拉丁译文正文、英文编者导言/逻辑分析与现代操作化。
