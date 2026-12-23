@@ -61,3 +61,13 @@
 - [来源与质量审计](books/rebiere-mathematics-and-mathematicians/audits/source-and-quality-audit.md)
 
 Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的数学哲学体系。新建 Skill 均明确区分编者、被引作者、历史材料与当代操作化。
+
+
+## 第六部书目：M. Moncalm《思想与语言的起源》
+
+- [书目说明](books/moncalm-origin-thought-speech/README.md)
+- [理论框架](books/moncalm-origin-thought-speech/FRAMEWORK.md)
+- [原书结构](books/moncalm-origin-thought-speech/BOOKS.md)
+- [8 个 Skill 索引](books/moncalm-origin-thought-speech/SKILL-INDEX.md)
+
+本批次以思想—语言关系、认知环节、比较认知、史前推论、语言历史、神话隐喻、认识范畴与术语精确性为主题，包含 4 组配对 Skill。
