@@ -188,3 +188,14 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 - [来源与质量审计](books/plato-symposium/audits/source-and-quality-audit.md)
 
 依据 Benjamin Jowett 英译本对话正文，提炼14个原著主题 Skill。核心研究线索为爱欲如何由匮乏出发，指向美、善、生成、不朽与智慧。
+
+
+## 新增书目：柏拉图《苏格拉底的申辩》
+
+- [书目目录](books/plato-apology/README.md)
+- [理论框架](books/plato-apology/FRAMEWORK.md)
+- [原书信息与结构](books/plato-apology/BOOKS.md)
+- [14 个 Skill 索引](books/plato-apology/SKILL-INDEX.md)
+- [来源与质量审计](books/plato-apology/audits/source-and-quality-audit.md)
+
+本批次依据 F. A. Wolf 编校的1812年拉丁文版（Project Gutenberg #51139）提炼14个主题 Skill、7组配对能力及1个收束性问责 Skill。明确区分拉丁译文正文、英文编者导言/逻辑分析与现代操作化。
