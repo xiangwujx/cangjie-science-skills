@@ -5,7 +5,7 @@ description: |
 source_book: Elements of Physiophilosophy — Lorenz Oken, translated by Alfred Tulk (1847)
 source_chapter: Part III, Organognosy
 tags: [oken, history-of-science, naturphilosophie, systems-thinking, conceptual-analysis]
-related_skills: [oken-不要把奥肯的宇宙—有机体同构论当作生理学事实；具体器官功能需依据现代证据。, oken-naturphilosophie-critical-audit]
+related_skills: [oken-naturphilosophie-critical-audit]
 ---
 
 # 器官—系统关系映射

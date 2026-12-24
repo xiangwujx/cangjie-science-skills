@@ -5,7 +5,7 @@ description: |
 source_book: Elements of Physiophilosophy — Lorenz Oken, translated by Alfred Tulk (1847)
 source_chapter: 全书 Introduction; Parts I–III
 tags: [oken, history-of-science, naturphilosophie, systems-thinking, conceptual-analysis]
-related_skills: [oken-该 Skill 不因理论已过时而否定其思想史价值，也不因体系优美而接受其经验主张。, oken-naturphilosophie-critical-audit]
+related_skills: []
 ---
 
 # 思辨自然哲学批判性审查

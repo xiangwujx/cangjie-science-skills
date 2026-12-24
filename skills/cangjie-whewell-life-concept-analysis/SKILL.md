@@ -5,7 +5,7 @@ description: |
 source_book: 《科学思想史》 威廉·惠威尔（William Whewell）
 source_chapter: Book IX, Chapters I–V
 tags: [history-of-science, whewell, scientific-method, concept-analysis, evidence]
-related_skills: [cangjie-whewell-本书反映十九世纪生物学状态，不能把当时生命力学说当作现代共识。]
+related_skills: []
 ---
 
 # 生命概念与功能分析：惠威尔科学思想的可执行蒸馏
@@ -48,7 +48,6 @@ related_skills: [cangjie-whewell-本书反映十九世纪生物学状态，不�
 
 ### 与相邻 Skill 的区分
 
-- 与 `cangjie-whewell-本书反映十九世纪生物学状态，不能把当时生命力学说当作现代共识。` 配对：本 Skill 处理“生命概念与功能分析”，配对项处理互补环节。
 - 本 Skill 不替代领域专业知识、统计检验、实验设计或工程规范。
 
 ## E — 可执行步骤 (Execution)
@@ -89,10 +88,10 @@ related_skills: [cangjie-whewell-本书反映十九世纪生物学状态，不�
 
 - 将本 Skill 的当代执行步骤误认为惠威尔原书中已有的标准化流程。
 - 将方法论上的相似性误认为不同理论主张完全等同。
+- （历史补记·配对边界）本书反映十九世纪生物学状态，不能把当时生命力学说当作现代共识。
 
 ## 相关 skills
 
-- pairs-with: `cangjie-whewell-本书反映十九世纪生物学状态，不能把当时生命力学说当作现代共识。`（互补方法）
 - part-of: 《科学思想史》全书科学知识生成与概念演化框架
 
 ## 审计信息

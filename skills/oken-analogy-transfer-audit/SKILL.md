@@ -5,7 +5,7 @@ description: |
 source_book: Elements of Physiophilosophy — Lorenz Oken, translated by Alfred Tulk (1847)
 source_chapter: Introduction; Part I; Part III
 tags: [oken, history-of-science, naturphilosophie, systems-thinking, conceptual-analysis]
-related_skills: [oken-类比的启发价值不等于证据价值；不可用比喻替代机制证明。, oken-naturphilosophie-critical-audit]
+related_skills: [oken-naturphilosophie-critical-audit]
 ---
 
 # 类比迁移有效性审计

@@ -5,7 +5,7 @@ description: |
 source_book: Elements of Physiophilosophy — Lorenz Oken, translated by Alfred Tulk (1847)
 source_chapter: Part III, Vegetable Kingdom: Phytogeny
 tags: [oken, history-of-science, naturphilosophie, systems-thinking, conceptual-analysis]
-related_skills: [oken-奥肯关于植物器官重复和环境作用的部分论述有历史局限，不能当作现行植物学定论。, oken-naturphilosophie-critical-audit]
+related_skills: [oken-naturphilosophie-critical-audit]
 ---
 
 # 植物发生与形态序列分析

@@ -5,7 +5,7 @@ description: |
 source_book: 惠威尔《科学思想史》；奥肯《自然哲学纲要》
 source_chapter: Whewell: Book I, Chapter I; Book I, Chapter VII; Book III, Chapter IX; Oken: Introduction; Mathesis; Biology
 tags: [cross-book, whewell, oken, methodology, critical-analysis]
-related_skills: [cangjie-whewell, oken-naturphilosophie-critical-audit]
+related_skills: [oken-naturphilosophie-critical-audit]
 ---
 
 # 整体—事实双向分析

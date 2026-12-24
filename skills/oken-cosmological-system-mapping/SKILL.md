@@ -5,7 +5,7 @@ description: |
 source_book: Elements of Physiophilosophy — Lorenz Oken, translated by Alfred Tulk (1847)
 source_chapter: Part I, Hylogeny; Part II, Cosmogony
 tags: [oken, history-of-science, naturphilosophie, systems-thinking, conceptual-analysis]
-related_skills: [oken-书中以太宇宙论和天体生成解释已不代表现代天文学与物理学。, oken-naturphilosophie-critical-audit]
+related_skills: [oken-naturphilosophie-critical-audit]
 ---
 
 # 宇宙系统结构建模

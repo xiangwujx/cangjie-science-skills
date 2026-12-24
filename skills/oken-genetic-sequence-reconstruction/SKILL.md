@@ -5,7 +5,7 @@ description: |
 source_book: Elements of Physiophilosophy — Lorenz Oken, translated by Alfred Tulk (1847)
 source_chapter: Part I, Pneumatogeny and Hylogeny; Part II, Cosmogony and Stöchiogeny; Part III, Biology
 tags: [oken, history-of-science, naturphilosophie, systems-thinking, conceptual-analysis]
-related_skills: [oken-奥肯的生成链是哲学体系内部的构造，不应直接等同现代宇宙史、生物演化史。, oken-naturphilosophie-critical-audit]
+related_skills: [oken-naturphilosophie-critical-audit]
 ---
 
 # 生成序列与阶段转换重建

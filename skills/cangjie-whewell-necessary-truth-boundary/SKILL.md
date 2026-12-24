@@ -5,7 +5,7 @@ description: |
 source_book: 《科学思想史》 威廉·惠威尔（William Whewell）
 source_chapter: Book I, Chapters III and V; Chapter I, Sect. 2
 tags: [history-of-science, whewell, scientific-method, concept-analysis, evidence]
-related_skills: [cangjie-whewell-惠威尔的先验观念论有其历史立场，不能直接等同现代逻辑或认知科学。]
+related_skills: []
 ---
 
 # 必然真理边界辨析：惠威尔科学思想的可执行蒸馏
@@ -48,7 +48,6 @@ related_skills: [cangjie-whewell-惠威尔的先验观念论有其历史立场�
 
 ### 与相邻 Skill 的区分
 
-- 与 `cangjie-whewell-惠威尔的先验观念论有其历史立场，不能直接等同现代逻辑或认知科学。` 配对：本 Skill 处理“必然真理边界辨析”，配对项处理互补环节；两者应按问题所在环节调用。
 - 本 Skill 不替代领域专业知识、统计检验、实验设计或工程规范。
 
 ## E — 可执行步骤 (Execution)
@@ -89,10 +88,10 @@ related_skills: [cangjie-whewell-惠威尔的先验观念论有其历史立场�
 
 - 将本 Skill 的当代执行步骤误认为惠威尔原书中已有的标准化流程。
 - 将方法论上的相似性误认为不同理论主张完全等同。
+- （历史补记·配对边界）惠威尔的先验观念论有其历史立场，不能直接等同现代逻辑或认知科学。
 
 ## 相关 skills
 
-- pairs-with: `cangjie-whewell-惠威尔的先验观念论有其历史立场，不能直接等同现代逻辑或认知科学。`（互补方法）
 - part-of: 《科学思想史》全书科学知识生成与概念演化框架
 
 ## 审计信息

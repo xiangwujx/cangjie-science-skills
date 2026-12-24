@@ -5,7 +5,7 @@ description: |
 source_book: 惠威尔《科学思想史》；奥肯《自然哲学纲要》
 source_chapter: Whewell: Book I, Chapter I; Books II–X（各科学基本观念与分类）; Oken: 全书 Parts I–III；Kingdoms of Nature; Biology
 tags: [cross-book, whewell, oken, methodology, critical-analysis]
-related_skills: [cangjie-whewell, oken-naturphilosophie-critical-audit]
+related_skills: [oken-naturphilosophie-critical-audit]
 ---
 
 # 跨学科统一性审查

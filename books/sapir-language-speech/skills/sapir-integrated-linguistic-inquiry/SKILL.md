@@ -5,7 +5,7 @@ description: |
 source_book: Edward Sapir, Language: An Introduction to the Study of Speech
 source_chapter: Chapter I–XI
 tags: [sapir, language, linguistics, methodology, critical-analysis]
-related_skills: [sapir-integrated-linguistic-inquiry]
+related_skills: []
 ---
 
 # 语言研究的多层证据整合

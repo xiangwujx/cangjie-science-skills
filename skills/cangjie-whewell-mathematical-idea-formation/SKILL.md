@@ -5,7 +5,7 @@ description: |
 source_book: 《科学思想史》 威廉·惠威尔（William Whewell）
 source_chapter: Book II, Chapters II–X
 tags: [history-of-science, whewell, scientific-method, concept-analysis, evidence]
-related_skills: [cangjie-whewell-惠威尔对空间和时间的论述有特定历史背景，不能替代现代数学基础研究。]
+related_skills: []
 ---
 
 # 数学基本观念建构：惠威尔科学思想的可执行蒸馏
@@ -48,7 +48,6 @@ related_skills: [cangjie-whewell-惠威尔对空间和时间的论述有特定�
 
 ### 与相邻 Skill 的区分
 
-- 与 `cangjie-whewell-惠威尔对空间和时间的论述有特定历史背景，不能替代现代数学基础研究。` 配对：本 Skill 处理“数学基本观念建构”，配对项处理互补环节；两者应按问题所在环节调用。
 - 本 Skill 不替代领域专业知识、统计检验、实验设计或工程规范。
 
 ## E — 可执行步骤 (Execution)
@@ -89,10 +88,10 @@ related_skills: [cangjie-whewell-惠威尔对空间和时间的论述有特定�
 
 - 将本 Skill 的当代执行步骤误认为惠威尔原书中已有的标准化流程。
 - 将方法论上的相似性误认为不同理论主张完全等同。
+- （历史补记·配对边界）惠威尔对空间和时间的论述有特定历史背景，不能替代现代数学基础研究。
 
 ## 相关 skills
 
-- pairs-with: `cangjie-whewell-惠威尔对空间和时间的论述有特定历史背景，不能替代现代数学基础研究。`（互补方法）
 - part-of: 《科学思想史》全书科学知识生成与概念演化框架
 
 ## 审计信息

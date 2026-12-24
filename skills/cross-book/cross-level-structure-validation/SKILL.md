@@ -5,7 +5,7 @@ description: |
 source_book: 惠威尔《科学思想史》；奥肯《自然哲学纲要》
 source_chapter: Whewell: Book I, Chapter I; Book I, Chapter VII; Book III, Chapters on morphology and classification; Oken: Part II, Stöchiogeny; Part III, Organosophy/Organogeny; Organognosy
 tags: [cross-book, whewell, oken, methodology, critical-analysis]
-related_skills: [cangjie-whewell, oken-naturphilosophie-critical-audit]
+related_skills: [oken-naturphilosophie-critical-audit]
 ---
 
 # 跨层级结构验证

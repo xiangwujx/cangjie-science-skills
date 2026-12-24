@@ -5,7 +5,7 @@ description: |
 source_book: Isaac Newton, Philosophiae Naturalis Principia Mathematica
 source_chapter: Definitions; Laws of Motion; Liber I–III; General Scholium
 tags: [newton, principia, natural-philosophy, mathematics, mechanics, evidence]
-related_skills: [cangjie-newton-模型验证]
+related_skills: [mathematical-model-empirical-fit]
 ---
 
 # 牛顿自然哲学方法链综合审查：牛顿《自然哲学的数学原理》方法论蒸馏
@@ -62,7 +62,7 @@ related_skills: [cangjie-newton-模型验证]
 
 ## 配对关系
 
-- 配对Skill：`cangjie-newton-模型验证`（undefined）。
+- 配对Skill：`mathematical-model-empirical-fit`（互补方法）。
 - 相关惠威尔接口：数学推理审计、经验与证据校准、理论—事实双向审查；接口只表示方法互补，不代表思想完全相同。
 
 ## 审计信息

@@ -5,7 +5,7 @@ description: |
 source_book: Isaac Newton, Philosophiae Naturalis Principia Mathematica
 source_chapter: General Scholium; Rules of Reasoning
 tags: [newton, principia, natural-philosophy, mathematics, mechanics, evidence]
-related_skills: [cangjie-newton-方法与边界]
+related_skills: []
 ---
 
 # 自然哲学与形而上学边界：牛顿《自然哲学的数学原理》方法论蒸馏
@@ -61,7 +61,6 @@ related_skills: [cangjie-newton-方法与边界]
 
 ## 配对关系
 
-- 配对Skill：`cangjie-newton-方法与边界`（undefined）。
 - 相关惠威尔接口：数学推理审计、经验与证据校准、理论—事实双向审查；接口只表示方法互补，不代表思想完全相同。
 
 ## 审计信息

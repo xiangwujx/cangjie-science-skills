@@ -5,7 +5,7 @@ description: |
 source_book: 惠威尔《科学思想史》；奥肯《自然哲学纲要》
 source_chapter: Whewell: Book I, Chapters I and VII; Book III, Chapter IX; Book X; Oken: 全书 Parts I–III，尤其跨领域推演
 tags: [cross-book, whewell, oken, methodology, critical-analysis]
-related_skills: [cangjie-whewell, oken-naturphilosophie-critical-audit]
+related_skills: [oken-naturphilosophie-critical-audit]
 ---
 
 # 理论体系自我修正

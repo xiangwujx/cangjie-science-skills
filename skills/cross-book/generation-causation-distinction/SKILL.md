@@ -5,7 +5,7 @@ description: |
 source_book: 惠威尔《科学思想史》；奥肯《自然哲学纲要》
 source_chapter: Whewell: Book I, Chapter I; Book III, Chapters on causation and historical sciences; Oken: Mathesis; Cosmogony; Stöchiogeny; Organogeny; Zoogeny
 tags: [cross-book, whewell, oken, methodology, critical-analysis]
-related_skills: [cangjie-whewell, oken-naturphilosophie-critical-audit]
+related_skills: [oken-naturphilosophie-critical-audit]
 ---
 
 # 生成—因果区分
