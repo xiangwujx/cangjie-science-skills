@@ -129,6 +129,24 @@
    "stop": "当任务为恒星核合成计算，停止科普讨论，改做核天体计算。",
    "b": "★轻元素合成据解析稿，丰度数值标「书中口径」★。",
    "discipline": ["R 段已标锚点。", "须作区分。", "须留计算例外。"]
+  },
+  {
+   "name": "cangjie-anchor-first-three-minutes",
+   "title": "锚点：1977 原版与章题定位",
+   "one_line": "不标页码，只标章题。",
+   "desc": "当引用本册时使用：三步——标 Basic Books 1977 年初版（后有增补版）、说明解析只标章题要旨而不标页码不作逐字引用、再看引用数值时须同时标「书中口径」；判据是「原版一句＋定位方式一句＋数值口径一句」。不适用于该书各语种译本的比对。英文触发：cite The First Three Minutes.",
+   "chapter": "锚点制度",
+   "tags": ["weinberg", "citation", "anchor", "cangjie"],
+   "related": ["cangjie-numeric-era", "cangjie-element-synthesis"],
+   "r": "解析稿据合规说明指出：所据为 Steven Weinberg《The First Three Minutes: A Modern View of the Origin of the Universe》（Basic Books，1977 年初版，后有增补版）；中译本有多种，译者与版次互异；本解析只标章题要旨，不标页码、不作逐字引用；凡涉数值一律标明「书中口径」（合规说明〔锚点〕〔信息〕）。",
+   "i": "章题可跨版，页码不行。",
+   "a1": "解析稿明列书目、译本状况与标注方式（合规说明）。",
+   "a2": "做引注规范；做读书笔记；做课程讲义；做论文写作。",
+   "e": ["标原版", "定定位方式", "标数值口径", "判一句：这条页码核过吗"],
+   "out": "原版＋定位＋口径。",
+   "stop": "当任务为译本比对，停止本册锚点，改做版本考。",
+   "b": "★Basic Books 1977；只标章题★。",
+   "discipline": ["R 段已标锚点。", "须标数值口径。", "须留版本例外。"]
   }
  ]
 }
