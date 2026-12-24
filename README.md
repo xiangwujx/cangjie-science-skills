@@ -285,6 +285,6 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 | 031 | 贝尔纳《科学的社会功能》 | 已蒸馏 7 张 | `books/p031-kexuedeshehuigongneng/` |
 | 032 | 迈克尔·波兰尼《个人知识》 | 已蒸馏 7 张 | `books/p032-gerenzhishi/` |
 | 033 | 阿尔弗雷德·诺思·怀特海《科学与近代世界》 | 已蒸馏 7 张 | `books/p033-kexueyujindaishijie/` |
-| 034 | 阿诺德·佩西、白馥兰《世界文明中的技术》 | 待蒸馏 | `books/p034-shijiewenmingzhongdejish/` |
-| 035 | 马克斯·雅默《量子力学的哲学》 | 待蒸馏 | `books/p035-liangzilixuedezhexue/` |
+| 034 | 阿诺德·佩西、白馥兰《世界文明中的技术》 | 已蒸馏 7 张 | `books/p034-shijiewenmingzhongdejish/` |
+| 035 | 马克斯·雅默《量子力学的哲学》 | 已蒸馏 7 张 | `books/p035-liangzilixuedezhexue/` |
 
