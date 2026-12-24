@@ -323,8 +323,8 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 
 | # | 书目 | 状态 | 目录 |
 |---|---|---|---|
-| 058 | 伊曼努尔·康德《自然地理学》 | 待蒸馏 | `books/p058-zirandilixue/` |
-| 059 | 大卫·哈维《地理学中的解释》 | 待蒸馏 | `books/p059-dilixuezhongdejieshi/` |
+| 058 | 伊曼努尔·康德《自然地理学》 | 已蒸馏 8 张 | `books/p058-zirandilixue/` |
+| 059 | 大卫·哈维《地理学中的解释》 | 已蒸馏 9 张 | `books/p059-dilixuezhongdejieshi/` |
 | 060 | 威廉·坎宁安、玛丽·坎宁安《环境科学：全球关注》 | 待蒸馏 | `books/p060-huanjingkexuequanqiuguanzhu/` |
 | 061 | 威廉·鲁迪曼《地球的气候：过去与未来》 | 待蒸馏 | `books/p061-diqiudeqihouguoquyuweilai/` |
 | 062 | 尤金·奥杜姆等《生态学基础》 | 待蒸馏 | `books/p062-shengtaixuejichu/` |
