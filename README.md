@@ -325,9 +325,9 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 |---|---|---|---|
 | 058 | 伊曼努尔·康德《自然地理学》 | 已蒸馏 8 张 | `books/p058-zirandilixue/` |
 | 059 | 大卫·哈维《地理学中的解释》 | 已蒸馏 9 张 | `books/p059-dilixuezhongdejieshi/` |
-| 060 | 威廉·坎宁安、玛丽·坎宁安《环境科学：全球关注》 | 待蒸馏 | `books/p060-huanjingkexuequanqiuguanzhu/` |
-| 061 | 威廉·鲁迪曼《地球的气候：过去与未来》 | 待蒸馏 | `books/p061-diqiudeqihouguoquyuweilai/` |
-| 062 | 尤金·奥杜姆等《生态学基础》 | 待蒸馏 | `books/p062-shengtaixuejichu/` |
+| 060 | 威廉·坎宁安、玛丽·坎宁安《环境科学：全球关注》 | 已蒸馏 8 张 | `books/p060-huanjingkexuequanqiuguanzhu/` |
+| 061 | 威廉·鲁迪曼《地球的气候：过去与未来》 | 已蒸馏 8 张 | `books/p061-diqiudeqihouguoquyuweilai/` |
+| 062 | 尤金·奥杜姆等《生态学基础》 | 已蒸馏 8 张 | `books/p062-shengtaixuejichu/` |
 | 063 | 弗兰克·普雷斯等《了解地球》 | 待蒸馏 | `books/p063-liaojiediqiu/` |
 | 064 | 斯图尔特·查平等《陆地生态系统生态学原理》 | 待蒸馏 | `books/p064-ludishengtaixitongshengtaixueyuanli/` |
 | 065 | 爱德华·凯勒《环境地质学》 | 待蒸馏 | `books/p065-huanjingdizhixue/` |
