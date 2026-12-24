@@ -279,9 +279,9 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 | 025 | 昂利·彭加勒《科学与假设》 | 已蒸馏 7 张 | `books/p025-kexueyujiashe/` |
 | 026 | 普雷斯顿·詹姆斯《地理学思想史》 | 已蒸馏 7 张 | `books/p026-dilixuesixiangshi/` |
 | 027 | 李约瑟《中国科学技术史》 | 已蒸馏 7 张 | `books/p027-zhongguokexuejishushi/` |
-| 028 | 查尔斯·吉利斯皮《创世记与地质学》 | 待蒸馏 | `books/p028-chuangshijiyudizhixue/` |
-| 029 | 梁启超《中国近三百年学术史》 | 待蒸馏 | `books/p029-zhongguojinsanbainianxue/` |
-| 030 | 汪诘《星空的琴弦：天文学史话》 | 待蒸馏 | `books/p030-xingkongdeqinxiantianwe/` |
+| 028 | 查尔斯·吉利斯皮《创世记与地质学》 | 已蒸馏 7 张 | `books/p028-chuangshijiyudizhixue/` |
+| 029 | 梁启超《中国近三百年学术史》 | 已蒸馏 7 张 | `books/p029-zhongguojinsanbainianxue/` |
+| 030 | 汪诘《星空的琴弦：天文学史话》 | 已蒸馏 7 张 | `books/p030-xingkongdeqinxiantianwe/` |
 | 031 | 贝尔纳《科学的社会功能》 | 待蒸馏 | `books/p031-kexuedeshehuigongneng/` |
 | 032 | 迈克尔·波兰尼《个人知识》 | 待蒸馏 | `books/p032-gerenzhishi/` |
 | 033 | 阿尔弗雷德·诺思·怀特海《科学与近代世界》 | 待蒸馏 | `books/p033-kexueyujindaishijie/` |
