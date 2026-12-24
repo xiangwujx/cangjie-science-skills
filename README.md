@@ -305,8 +305,8 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 | 044 | 查尔斯·达尔文《物种起源》 | 已蒸馏 7 张 | `books/p044-wuzhongqiyuan/` |
 | 045 | 爱因斯坦等《物理学的进化》 | 已蒸馏 7 张 | `books/p045-wulixuedejinhua/` |
 | 046 | 理查德·福提《生命简史》 | 已蒸馏 7 张 | `books/p046-shengmingjianshi/` |
-| 047 | 理查德·费曼《物理学讲义》 | 待蒸馏 | `books/p047-wulixuejiangyi/` |
-| 048 | 理查德·费曼《物理定律的本性》 | 待蒸馏 | `books/p048-wulidinglvdebenxing/` |
+| 047 | 理查德·费曼《物理学讲义》 | 已蒸馏 7 张 | `books/p047-wulixuejiangyi/` |
+| 048 | 理查德·费曼《物理定律的本性》 | 已蒸馏 7 张 | `books/p048-wulidinglvdebenxing/` |
 | 049 | 理查德·费曼《费曼物理学讲义补编》 | 待蒸馏 | `books/p049-feimanwulixuejiangyibubi/` |
 | 050 | 理查德·费曼《费曼讲物理：入门》 | 待蒸馏 | `books/p050-feimanjiangwulirumen/` |
 | 051 | 理查德·道金斯《自私的基因》 | 待蒸馏 | `books/p051-zisidejiyin/` |

@@ -22,7 +22,7 @@ related_skills: [cangjie-unauthorised-biography, cangjie-extinction-and-recovery
 
 ## A1 — 原著中的应用
 
-解析稿明列副题的四十年亿年跨度（合规说明）。
+解析稿明列副题的四十亿年跨度（合规说明）。
 
 ## A2 — 触发场景
 
