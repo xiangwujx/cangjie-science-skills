@@ -336,8 +336,8 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 | 068 | 琳恩·塔利等《描述物理海洋学：导论》 | 已蒸馏 8 张 | `books/p068-miaoshuwulihaiyangxuedaolun/` |
 | 069 | 约翰·华莱士等《大气科学：导论》 | 已蒸馏 8 张 | `books/p069-daqikexuedaolun/` |
 | 070 | 美国国家研究院《重新发现地理学》 | 已蒸馏 8 张 | `books/p070-chongxinfaxiandilixue/` |
-| 071 | 蕾切尔·卡森《寂静的春天》 | 待蒸馏 | `books/p071-jijingdechuntian/` |
-| 072 | 詹姆斯·洛夫洛克《盖娅：地球生命的新视野》 | 待蒸馏 | `books/p072-gaiyadiqiushengmingdexinshi/` |
+| 071 | 蕾切尔·卡森《寂静的春天》 | 已蒸馏 8 张 | `books/p071-jijingdechuntian/` |
+| 072 | 詹姆斯·洛夫洛克《盖娅：地球生命的新视野》 | 已蒸馏 8 张 | `books/p072-gaiyadiqiushengmingdexinshi/` |
 | 073 | 迈克尔·贝贡等《生态学：个体、种群和群落》 | 待蒸馏 | `books/p073-shengtaixuegetizhongqunhequnluo/` |
 | 074 | 阿德里安·吉尔《大气—海洋动力学》 | 待蒸馏 | `books/p074-daqihaiyangdonglixue/` |
 
