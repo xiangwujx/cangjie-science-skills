@@ -219,3 +219,33 @@
 本文件仍为旧体例（惠威尔核心 + 自然哲学）扁平卡索引；「科学史与科学哲学卷」35 册 247 张卡的逐册索引不并入本表，见各册目录下的 `SKILL-INDEX.md`：
 - 总目录与规模表：[README.md](README.md) 末节「科学史与科学哲学卷（新增 35 册）」
 - 逐册入口：`books/p001-*` … `books/p035-*/SKILL-INDEX.md`
+
+
+## 自然科学卷索引入口（追加，2026-12-24）
+
+本卷 22 册（p036—p057）的卡片索引见各册目录下的 `SKILL-INDEX.md`：
+
+- `books/p036-yuzhou/` 卡尔·萨根《宇宙》
+- `books/p037-liangzichanglun/` 史蒂文·温伯格《量子场论》
+- `books/p038-shijianjianshi/` 史蒂芬·霍金《时间简史》
+- `books/p039-shengmingshishenme/` 埃尔温·薛定谔《生命是什么》
+- `books/p040-huaxuejichulun/` 拉瓦锡《化学基础论》
+- `books/p041-shengwuxuesixiangfazhand/` 恩斯特·迈尔《生物学思想发展的历史》
+- `books/p042-jiyinchuan/` 悉达多·穆克吉《基因传》
+- `books/p043-qimiaodeshengming/` 古尔德《奇妙的生命》
+- `books/p044-wuzhongqiyuan/` 达尔文《物种起源》
+- `books/p045-wulixuedejinhua/` 爱因斯坦等《物理学的进化》
+- `books/p046-shengmingjianshi/` 福提《生命简史》
+- `books/p047-wulixuejiangyi/` 费曼《物理学讲义》
+- `books/p048-wulidinglvdebenxing/` 费曼《物理定律的本性》
+- `books/p049-feimanwulixuejiangyibubi/` 费曼《费曼物理学讲义补编》
+- `books/p050-feimanjiangwulirumen/` 费曼《费曼讲物理：入门》
+- `books/p051-zisidejiyin/` 道金斯《自私的基因》
+- `books/p052-huaxuezhexuexintixi/` 道尔顿《化学哲学新体系》
+- `books/p053-yuzhou/` 阿西莫夫《宇宙》
+- `books/p054-aisiweierkexuezhexueshou/` 《爱思唯尔科学哲学手册·生物学哲学》
+- `books/p055-shuangluoxuan/` 沃森《双螺旋》
+- `books/p056-huaxuejianshi/` 柏廷顿《化学简史》
+- `books/p057-kuakeyumeizhoubao/` 盖尔曼《夸克与美洲豹》
+
+（本节只加指针，不重建旧索引。）

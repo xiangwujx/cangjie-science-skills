@@ -37,7 +37,7 @@
 | 17 | 柏拉图《会饮篇》 | 14 张 | `books/plato-symposium/` |
 | 18 | 柏拉图《泰阿泰德》 | 13 张 | `books/plato-theaetetus/` |
 
-**旧体例 18 个书目槽位共 278 个 Skill；并入「科学史与科学哲学卷」35 册 247 个 Skill 后，全库共 525 个 Skill**（含 `skills/` 与 `books/` 两套布局：惠威尔、奥肯为早期扁平布局，其余书为 `books/<书>/skills/<卡>/`；跨书目卡另计于各书 `cross-book/`）。本表口径按磁盘实文件核对（2026-12-23）。
+**旧体例 18 个书目槽位共 278 个 Skill；并入「科学史与科学哲学卷」35 册 247 个 Skill、「自然科学卷」22 册 155 个 Skill 后，全库共 680 个 Skill**（含 `skills/` 与 `books/` 两套布局：惠威尔、奥肯为早期扁平布局，其余书为 `books/<书>/skills/<卡>/`；跨书目卡另计于各书 `cross-book/`）。本表口径按磁盘实文件核对（2026-12-24）。
 
 ## 使用
 将 `skills/` 下的独立 Skill 目录复制到 WorkBuddy 的 skills 目录。仓库不重新分发整本 EPUB。
