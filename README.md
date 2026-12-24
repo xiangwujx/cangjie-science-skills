@@ -332,8 +332,8 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 | 064 | 斯图尔特·查平等《陆地生态系统生态学原理》 | 已蒸馏 8 张 | `books/p064-ludishengtaixitongshengtaixueyuanli/` |
 | 065 | 爱德华·凯勒《环境地质学》 | 已蒸馏 8 张 | `books/p065-huanjingdizhixue/` |
 | 066 | 爱德华·塔贝克等《地球科学》 | 已蒸馏 7 张 | `books/p066-diqiukexue/` |
-| 067 | 理查德·哈特向《地理学性质的透视》 | 待蒸馏 | `books/p067-dilixuexingzhiditoushi/` |
-| 068 | 琳恩·塔利等《描述物理海洋学：导论》 | 待蒸馏 | `books/p068-miaoshuwulihaiyangxuedaolun/` |
+| 067 | 理查德·哈特向《地理学性质的透视》 | 已蒸馏 8 张 | `books/p067-dilixuexingzhiditoushi/` |
+| 068 | 琳恩·塔利等《描述物理海洋学：导论》 | 已蒸馏 8 张 | `books/p068-miaoshuwulihaiyangxuedaolun/` |
 | 069 | 约翰·华莱士等《大气科学：导论》 | 待蒸馏 | `books/p069-daqikexuedaolun/` |
 | 070 | 美国国家研究院《重新发现地理学》 | 待蒸馏 | `books/p070-chongxinfaxiandilixue/` |
 | 071 | 蕾切尔·卡森《寂静的春天》 | 待蒸馏 | `books/p071-jijingdechuntian/` |
