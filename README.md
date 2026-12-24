@@ -294,9 +294,9 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 
 | # | 书目 | 状态 | 目录 |
 |---|---|---|---|
-| 036 | 卡尔·萨根《宇宙》 | 待蒸馏 | `books/p036-yuzhou/` |
-| 037 | 史蒂文·温伯格《量子场论》 | 待蒸馏 | `books/p037-liangzichanglun/` |
-| 038 | 史蒂芬·霍金《时间简史》 | 待蒸馏 | `books/p038-shijianjianshi/` |
+| 036 | 卡尔·萨根《宇宙》 | 已蒸馏 7 张 | `books/p036-yuzhou/` |
+| 037 | 史蒂文·温伯格《量子场论》 | 已蒸馏 7 张 | `books/p037-liangzichanglun/` |
+| 038 | 史蒂芬·霍金《时间简史》 | 已蒸馏 7 张 | `books/p038-shijianjianshi/` |
 | 039 | 埃尔温·薛定谔《生命是什么》 | 待蒸馏 | `books/p039-shengmingshishenme/` |
 | 040 | 安托万·洛朗·德·拉瓦锡《化学基础论》 | 待蒸馏 | `books/p040-huaxuejichulun/` |
 | 041 | 恩斯特·迈尔《生物学思想发展的历史》 | 待蒸馏 | `books/p041-shengwuxuesixiangfazhand/` |
