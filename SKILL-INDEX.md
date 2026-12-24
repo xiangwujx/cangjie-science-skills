@@ -249,3 +249,26 @@
 - `books/p057-kuakeyumeizhoubao/` 盖尔曼《夸克与美洲豹》
 
 （本节只加指针，不重建旧索引。）
+
+
+## 地球科学与环境科学卷索引入口（追加，2026-12-24）
+
+本卷 17 册（p058—p074，136 张卡）的卡片索引见各册目录下的 `SKILL-INDEX.md`：
+
+- `books/p058-zirandilixue/` 伊曼努尔·康德《自然地理学》
+- `books/p059-dilixuezhongdejieshi/` 大卫·哈维《地理学中的解释》
+- `books/p060-huanjingkexuequanqiuguanzhu/` 威廉·坎宁安、玛丽·坎宁安《环境科学：全球关注》
+- `books/p061-diqiudeqihouguoquyuweilai/` 威廉·鲁迪曼《地球的气候：过去与未来》
+- `books/p062-shengtaixuejichu/` 尤金·奥杜姆等《生态学基础》
+- `books/p063-liaojiediqiu/` 弗兰克·普雷斯等《了解地球》
+- `books/p064-ludishengtaixitongshengtaixueyuanli/` 斯图尔特·查平等《陆地生态系统生态学原理》
+- `books/p065-huanjingdizhixue/` 爱德华·凯勒《环境地质学》
+- `books/p066-diqiukexue/` 爱德华·塔贝克等《地球科学》
+- `books/p067-dilixuexingzhiditoushi/` 理查德·哈特向《地理学性质的透视》
+- `books/p068-miaoshuwulihaiyangxuedaolun/` 琳恩·塔利等《描述物理海洋学：导论》
+- `books/p069-daqikexuedaolun/` 约翰·华莱士等《大气科学：导论》
+- `books/p070-chongxinfaxiandilixue/` 美国国家研究院《重新发现地理学》
+- `books/p071-jijingdechuntian/` 蕾切尔·卡森《寂静的春天》
+- `books/p072-gaiyadiqiushengmingdexinshi/` 詹姆斯·洛夫洛克《盖娅：地球生命的新视野》
+- `books/p073-shengtaixuegetizhongqunhequnluo/` 迈克尔·贝贡等《生态学：个体、种群和群落》
+- `books/p074-daqihaiyangdonglixue/` 阿德里安·吉尔《大气—海洋动力学》
