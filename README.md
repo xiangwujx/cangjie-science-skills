@@ -330,8 +330,8 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 | 062 | 尤金·奥杜姆等《生态学基础》 | 已蒸馏 8 张 | `books/p062-shengtaixuejichu/` |
 | 063 | 弗兰克·普雷斯等《了解地球》 | 已蒸馏 8 张 | `books/p063-liaojiediqiu/` |
 | 064 | 斯图尔特·查平等《陆地生态系统生态学原理》 | 已蒸馏 8 张 | `books/p064-ludishengtaixitongshengtaixueyuanli/` |
-| 065 | 爱德华·凯勒《环境地质学》 | 待蒸馏 | `books/p065-huanjingdizhixue/` |
-| 066 | 爱德华·塔贝克等《地球科学》 | 待蒸馏 | `books/p066-diqiukexue/` |
+| 065 | 爱德华·凯勒《环境地质学》 | 已蒸馏 8 张 | `books/p065-huanjingdizhixue/` |
+| 066 | 爱德华·塔贝克等《地球科学》 | 已蒸馏 7 张 | `books/p066-diqiukexue/` |
 | 067 | 理查德·哈特向《地理学性质的透视》 | 待蒸馏 | `books/p067-dilixuexingzhiditoushi/` |
 | 068 | 琳恩·塔利等《描述物理海洋学：导论》 | 待蒸馏 | `books/p068-miaoshuwulihaiyangxuedaolun/` |
 | 069 | 约翰·华莱士等《大气科学：导论》 | 待蒸馏 | `books/p069-daqikexuedaolun/` |
