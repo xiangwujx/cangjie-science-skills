@@ -268,8 +268,8 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 | 014 | 大卫·萨尔斯堡《女士品茶》 | 已蒸馏 7 张 | `books/p014-nvshipincha/` |
 | 015 | 威廉·惠威尔《科学思想史》 | 已蒸馏 6 张 | `books/p015-kexuesixiangshi/` |
 | 016 | 安德鲁·埃德 莱斯利·科马克《科学通史：从哲学到功用》 | 待蒸馏 | `books/p016-kexuetongshicongzhexued/` |
-| 017 | 巴斯·C·范·弗拉森《科学的形象》 | 待蒸馏 | `books/p017-kexuedexingxiang/` |
-| 018 | 弗朗西斯·培根《学术的伟大复兴》 | 待蒸馏 | `books/p018-xueshudeweidafuxing/` |
+| 017 | 巴斯·C·范·弗拉森《科学的形象》 | 已蒸馏 7 张 | `books/p017-kexuedexingxiang/` |
+| 018 | 弗朗西斯·培根《学术的伟大复兴》 | 已蒸馏 7 张 | `books/p018-xueshudeweidafuxing/` |
 | 019 | 弗朗西斯·培根《新工具》 | 待蒸馏 | `books/p019-xingongju/` |
 | 020 | 恩斯特·迈尔《生物学哲学》 | 待蒸馏 | `books/p020-shengwuxuezhexue/` |
 | 021 | 恩斯特·马赫《感觉的分析》 | 待蒸馏 | `books/p021-ganjuedefenxi/` |
