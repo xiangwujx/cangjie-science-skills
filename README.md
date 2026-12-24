@@ -300,9 +300,9 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 | 039 | 埃尔温·薛定谔《生命是什么》 | 已蒸馏 7 张 | `books/p039-shengmingshishenme/` |
 | 040 | 安托万·洛朗·德·拉瓦锡《化学基础论》 | 已蒸馏 7 张 | `books/p040-huaxuejichulun/` |
 | 041 | 恩斯特·迈尔《生物学思想发展的历史》 | 已蒸馏 7 张 | `books/p041-shengwuxuesixiangfazhand/` |
-| 042 | 悉达多·穆克吉《基因传》 | 待蒸馏 | `books/p042-jiyinchuan/` |
-| 043 | 斯蒂芬·杰·古尔德《奇妙的生命》 | 待蒸馏 | `books/p043-qimiaodeshengming/` |
-| 044 | 查尔斯·达尔文《物种起源》 | 待蒸馏 | `books/p044-wuzhongqiyuan/` |
+| 042 | 悉达多·穆克吉《基因传》 | 已蒸馏 7 张 | `books/p042-jiyinchuan/` |
+| 043 | 斯蒂芬·杰·古尔德《奇妙的生命》 | 已蒸馏 7 张 | `books/p043-qimiaodeshengming/` |
+| 044 | 查尔斯·达尔文《物种起源》 | 已蒸馏 7 张 | `books/p044-wuzhongqiyuan/` |
 | 045 | 爱因斯坦等《物理学的进化》 | 待蒸馏 | `books/p045-wulixuedejinhua/` |
 | 046 | 理查德·福提《生命简史》 | 待蒸馏 | `books/p046-shengmingjianshi/` |
 | 047 | 理查德·费曼《物理学讲义》 | 待蒸馏 | `books/p047-wulixuejiangyi/` |
