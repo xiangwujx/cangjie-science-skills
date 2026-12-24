@@ -37,7 +37,7 @@
 | 17 | 柏拉图《会饮篇》 | 14 张 | `books/plato-symposium/` |
 | 18 | 柏拉图《泰阿泰德》 | 13 张 | `books/plato-theaetetus/` |
 
-**18 个书目槽位，共 278 个 Skill**（含 `skills/` 与 `books/` 两套布局：惠威尔、奥肯为早期扁平布局，其余书为 `books/<书>/skills/<卡>/`；跨书目卡另计于各书 `cross-book/`）。本表口径按磁盘实文件核对（2026-12-23）。
+**旧体例 18 个书目槽位共 278 个 Skill；并入「科学史与科学哲学卷」35 册 247 个 Skill 后，全库共 525 个 Skill**（含 `skills/` 与 `books/` 两套布局：惠威尔、奥肯为早期扁平布局，其余书为 `books/<书>/skills/<卡>/`；跨书目卡另计于各书 `cross-book/`）。本表口径按磁盘实文件核对（2026-12-23）。
 
 ## 使用
 将 `skills/` 下的独立 Skill 目录复制到 WorkBuddy 的 skills 目录。仓库不重新分发整本 EPUB。
@@ -255,19 +255,19 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 | 001 | I.伯纳德·科恩《新物理学的诞生》 | 已蒸馏 7 张 | `books/p001-xinwulixuededansheng/` |
 | 002 | 乔治·萨顿《科学史导论》 | 已蒸馏 7 张 | `books/p002-kexueshidaolun/` |
 | 003 | 亚历山大·柯瓦雷《从封闭世界到无限宇宙》 | 已蒸馏 7 张 | `books/p003-congfengbishijiedaowuxia/` |
-| 004 | 亚里士多德《物理学》 | 已蒸馏 7 张 | `books/p004-wulixue/` |
+| 004 | 亚里士多德《物理学》 | 已蒸馏 8 张（补锚点卡） | `books/p004-wulixue/` |
 | 005 | 伊姆雷·拉卡托斯《科学研究纲领方法论》 | 已蒸馏 7 张 | `books/p005-kexueyanjiuganglingfangf/` |
 | 006 | 伊恩·哈金《表征与干预》 | 已蒸馏 7 张 | `books/p006-biaozhengyuganyu/` |
 | 007 | 伽利略·伽利雷《关于两门新科学的对话》 | 已蒸馏 7 张 | `books/p007-guanyuliangmenxinkexuede/` |
 | 008 | 保罗·费耶阿本德《反对方法》 | 已蒸馏 7 张 | `books/p008-fanduifangfa/` |
 | 009 | 卡尔·古斯塔夫·亨普尔《自然科学的哲学》 | 已蒸馏 7 张 | `books/p009-zirankexuedezhexue/` |
 | 010 | 卡尔·波普尔《科学发现的逻辑》 | 已蒸馏 7 张 | `books/p010-kexuefaxiandeluoji/` |
-| 011 | 史蒂文·温伯格《最初三分钟》 | 已蒸馏 7 张 | `books/p011-zuichusanfenzhong/` |
+| 011 | 史蒂文·温伯格《最初三分钟》 | 已蒸馏 8 张（补锚点卡） | `books/p011-zuichusanfenzhong/` |
 | 012 | 吴国盛《科学的历程》 | 已蒸馏 7 张 | `books/p012-kexuedelicheng/` |
 | 013 | 大卫·克里斯蒂安《时间地图》 | 已蒸馏 7 张 | `books/p013-shijianditu/` |
 | 014 | 大卫·萨尔斯堡《女士品茶》 | 已蒸馏 7 张 | `books/p014-nvshipincha/` |
-| 015 | 威廉·惠威尔《科学思想史》 | 已蒸馏 6 张 | `books/p015-kexuesixiangshi/` |
-| 016 | 安德鲁·埃德 莱斯利·科马克《科学通史：从哲学到功用》 | 待蒸馏 | `books/p016-kexuetongshicongzhexued/` |
+| 015 | 威廉·惠威尔《科学思想史》 | 已蒸馏 7 张 | `books/p015-kexuesixiangshi/` |
+| 016 | 安德鲁·埃德 莱斯利·科马克《科学通史：从哲学到功用》 | 已蒸馏 7 张 | `books/p016-kexuetongshicongzhexued/` |
 | 017 | 巴斯·C·范·弗拉森《科学的形象》 | 已蒸馏 7 张 | `books/p017-kexuedexingxiang/` |
 | 018 | 弗朗西斯·培根《学术的伟大复兴》 | 已蒸馏 7 张 | `books/p018-xueshudeweidafuxing/` |
 | 019 | 弗朗西斯·培根《新工具》 | 已蒸馏 7 张 | `books/p019-xingongju/` |
