@@ -288,3 +288,32 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 | 034 | 阿诺德·佩西、白馥兰《世界文明中的技术》 | 已蒸馏 7 张 | `books/p034-shijiewenmingzhongdejish/` |
 | 035 | 马克斯·雅默《量子力学的哲学》 | 已蒸馏 7 张 | `books/p035-liangzilixuedezhexue/` |
 
+## 自然科学卷（新增 22 册）
+
+以「名著简牍·自然科学」解析稿为底本（同名 .md/.docx 取 .md），按一册一书蒸馏；卡片格式沿用 RIA++，目录与规模见下表。旧体例已收《自然哲学之数学原理》《自然哲学纲要》二种，本卷不重复蒸馏。
+
+| # | 书目 | 状态 | 目录 |
+|---|---|---|---|
+| 036 | 卡尔·萨根《宇宙》 | 待蒸馏 | `books/p036-yuzhou/` |
+| 037 | 史蒂文·温伯格《量子场论》 | 待蒸馏 | `books/p037-liangzichanglun/` |
+| 038 | 史蒂芬·霍金《时间简史》 | 待蒸馏 | `books/p038-shijianjianshi/` |
+| 039 | 埃尔温·薛定谔《生命是什么》 | 待蒸馏 | `books/p039-shengmingshishenme/` |
+| 040 | 安托万·洛朗·德·拉瓦锡《化学基础论》 | 待蒸馏 | `books/p040-huaxuejichulun/` |
+| 041 | 恩斯特·迈尔《生物学思想发展的历史》 | 待蒸馏 | `books/p041-shengwuxuesixiangfazhand/` |
+| 042 | 悉达多·穆克吉《基因传》 | 待蒸馏 | `books/p042-jiyinchuan/` |
+| 043 | 斯蒂芬·杰·古尔德《奇妙的生命》 | 待蒸馏 | `books/p043-qimiaodeshengming/` |
+| 044 | 查尔斯·达尔文《物种起源》 | 待蒸馏 | `books/p044-wuzhongqiyuan/` |
+| 045 | 爱因斯坦等《物理学的进化》 | 待蒸馏 | `books/p045-wulixuedejinhua/` |
+| 046 | 理查德·福提《生命简史》 | 待蒸馏 | `books/p046-shengmingjianshi/` |
+| 047 | 理查德·费曼《物理学讲义》 | 待蒸馏 | `books/p047-wulixuejiangyi/` |
+| 048 | 理查德·费曼《物理定律的本性》 | 待蒸馏 | `books/p048-wulidinglvdebenxing/` |
+| 049 | 理查德·费曼《费曼物理学讲义补编》 | 待蒸馏 | `books/p049-feimanwulixuejiangyibubi/` |
+| 050 | 理查德·费曼《费曼讲物理：入门》 | 待蒸馏 | `books/p050-feimanjiangwulirumen/` |
+| 051 | 理查德·道金斯《自私的基因》 | 待蒸馏 | `books/p051-zisidejiyin/` |
+| 052 | 约翰·道尔顿《化学哲学新体系》 | 待蒸馏 | `books/p052-huaxuezhexuexintixi/` |
+| 053 | 艾萨克·阿西莫夫《宇宙》 | 待蒸馏 | `books/p053-yuzhou/` |
+| 054 | 莫汉·马修、克里斯托弗·斯蒂芬斯《爱思唯尔科学哲学手册·生物学哲学》 | 待蒸馏 | `books/p054-aisiweierkexuezhexueshou/` |
+| 055 | 詹姆斯·D·沃森《双螺旋》 | 待蒸馏 | `books/p055-shuangluoxuan/` |
+| 056 | 詹姆斯·里迪克·柏廷顿《化学简史》 | 待蒸馏 | `books/p056-huaxuejianshi/` |
+| 057 | 默里·盖尔曼《夸克与美洲豹》 | 待蒸馏 | `books/p057-kuakeyumeizhoubao/` |
+

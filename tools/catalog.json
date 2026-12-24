@@ -278,5 +278,181 @@
   "author": "马克斯·雅默",
   "title": "量子力学的哲学",
   "src": "马克斯·雅默《量子力学的哲学》LY.md"
+ },
+ {
+  "idx": "p036",
+  "dir": "p036-yuzhou",
+  "label": "卡尔·萨根《宇宙》",
+  "author": "卡尔·萨根",
+  "title": "宇宙",
+  "src": "卡尔·萨根《宇宙》.md"
+ },
+ {
+  "idx": "p037",
+  "dir": "p037-liangzichanglun",
+  "label": "史蒂文·温伯格《量子场论》",
+  "author": "史蒂文·温伯格",
+  "title": "量子场论",
+  "src": "史蒂文·温伯格《量子场论》LY.md"
+ },
+ {
+  "idx": "p038",
+  "dir": "p038-shijianjianshi",
+  "label": "史蒂芬·霍金《时间简史》",
+  "author": "史蒂芬·霍金",
+  "title": "时间简史",
+  "src": "史蒂芬·霍金《时间简史》y.md"
+ },
+ {
+  "idx": "p039",
+  "dir": "p039-shengmingshishenme",
+  "label": "埃尔温·薛定谔《生命是什么》",
+  "author": "埃尔温·薛定谔",
+  "title": "生命是什么",
+  "src": "埃尔温·薛定谔《生命是什么》Y.md"
+ },
+ {
+  "idx": "p040",
+  "dir": "p040-huaxuejichulun",
+  "label": "安托万·洛朗·德·拉瓦锡《化学基础论》",
+  "author": "安托万·洛朗·德·拉瓦锡",
+  "title": "化学基础论",
+  "src": "安托万·洛朗·德·拉瓦锡《化学基础论》Y.md"
+ },
+ {
+  "idx": "p041",
+  "dir": "p041-shengwuxuesixiangfazhand",
+  "label": "恩斯特·迈尔《生物学思想发展的历史》",
+  "author": "恩斯特·迈尔",
+  "title": "生物学思想发展的历史",
+  "src": "恩斯特·迈尔《生物学思想发展的历史》LY.md"
+ },
+ {
+  "idx": "p042",
+  "dir": "p042-jiyinchuan",
+  "label": "悉达多·穆克吉《基因传》",
+  "author": "悉达多·穆克吉",
+  "title": "基因传",
+  "src": "悉达多·穆克吉《基因传》.md"
+ },
+ {
+  "idx": "p043",
+  "dir": "p043-qimiaodeshengming",
+  "label": "斯蒂芬·杰·古尔德《奇妙的生命》",
+  "author": "斯蒂芬·杰·古尔德",
+  "title": "奇妙的生命",
+  "src": "斯蒂芬·杰·古尔德《奇妙的生命》SY.md"
+ },
+ {
+  "idx": "p044",
+  "dir": "p044-wuzhongqiyuan",
+  "label": "查尔斯·达尔文《物种起源》",
+  "author": "查尔斯·达尔文",
+  "title": "物种起源",
+  "src": "查尔斯·达尔文《物种起源》Y.md"
+ },
+ {
+  "idx": "p045",
+  "dir": "p045-wulixuedejinhua",
+  "label": "爱因斯坦等《物理学的进化》",
+  "author": "爱因斯坦等",
+  "title": "物理学的进化",
+  "src": "爱因斯坦等《物理学的进化》.md"
+ },
+ {
+  "idx": "p046",
+  "dir": "p046-shengmingjianshi",
+  "label": "理查德·福提《生命简史》",
+  "author": "理查德·福提",
+  "title": "生命简史",
+  "src": "理查德·福提《生命简史》J.md"
+ },
+ {
+  "idx": "p047",
+  "dir": "p047-wulixuejiangyi",
+  "label": "理查德·费曼《物理学讲义》",
+  "author": "理查德·费曼",
+  "title": "物理学讲义",
+  "src": "理查德·费曼《物理学讲义》.md"
+ },
+ {
+  "idx": "p048",
+  "dir": "p048-wulidinglvdebenxing",
+  "label": "理查德·费曼《物理定律的本性》",
+  "author": "理查德·费曼",
+  "title": "物理定律的本性",
+  "src": "理查德·费曼《物理定律的本性》SY.md"
+ },
+ {
+  "idx": "p049",
+  "dir": "p049-feimanwulixuejiangyibubi",
+  "label": "理查德·费曼《费曼物理学讲义补编》",
+  "author": "理查德·费曼",
+  "title": "费曼物理学讲义补编",
+  "src": "理查德·费曼《费曼物理学讲义补编》FY.md"
+ },
+ {
+  "idx": "p050",
+  "dir": "p050-feimanjiangwulirumen",
+  "label": "理查德·费曼《费曼讲物理：入门》",
+  "author": "理查德·费曼",
+  "title": "费曼讲物理：入门",
+  "src": "理查德·费曼《费曼讲物理：入门》SY.md"
+ },
+ {
+  "idx": "p051",
+  "dir": "p051-zisidejiyin",
+  "label": "理查德·道金斯《自私的基因》",
+  "author": "理查德·道金斯",
+  "title": "自私的基因",
+  "src": "理查德·道金斯《自私的基因》LY.md"
+ },
+ {
+  "idx": "p052",
+  "dir": "p052-huaxuezhexuexintixi",
+  "label": "约翰·道尔顿《化学哲学新体系》",
+  "author": "约翰·道尔顿",
+  "title": "化学哲学新体系",
+  "src": "约翰·道尔顿《化学哲学新体系》LY.md"
+ },
+ {
+  "idx": "p053",
+  "dir": "p053-yuzhou",
+  "label": "艾萨克·阿西莫夫《宇宙》",
+  "author": "艾萨克·阿西莫夫",
+  "title": "宇宙",
+  "src": "艾萨克·阿西莫夫《宇宙》.md"
+ },
+ {
+  "idx": "p054",
+  "dir": "p054-aisiweierkexuezhexueshou",
+  "label": "莫汉·马修、克里斯托弗·斯蒂芬斯《爱思唯尔科学哲学手册·生物学哲学》",
+  "author": "莫汉·马修、克里斯托弗·斯蒂芬斯",
+  "title": "爱思唯尔科学哲学手册·生物学哲学",
+  "src": "莫汉·马修、克里斯托弗·斯蒂芬斯《爱思唯尔科学哲学手册·生物学哲学》SY.md"
+ },
+ {
+  "idx": "p055",
+  "dir": "p055-shuangluoxuan",
+  "label": "詹姆斯·D·沃森《双螺旋》",
+  "author": "詹姆斯·D·沃森",
+  "title": "双螺旋",
+  "src": "詹姆斯·D·沃森《双螺旋》SY.md"
+ },
+ {
+  "idx": "p056",
+  "dir": "p056-huaxuejianshi",
+  "label": "詹姆斯·里迪克·柏廷顿《化学简史》",
+  "author": "詹姆斯·里迪克·柏廷顿",
+  "title": "化学简史",
+  "src": "詹姆斯·里迪克·柏廷顿《化学简史》J.md"
+ },
+ {
+  "idx": "p057",
+  "dir": "p057-kuakeyumeizhoubao",
+  "label": "默里·盖尔曼《夸克与美洲豹》",
+  "author": "默里·盖尔曼",
+  "title": "夸克与美洲豹",
+  "src": "默里·盖尔曼《夸克与美洲豹》.md"
  }
 ]
