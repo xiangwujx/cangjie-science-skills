@@ -309,9 +309,9 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 | 048 | 理查德·费曼《物理定律的本性》 | 已蒸馏 7 张 | `books/p048-wulidinglvdebenxing/` |
 | 049 | 理查德·费曼《费曼物理学讲义补编》 | 已蒸馏 7 张 | `books/p049-feimanwulixuejiangyibubi/` |
 | 050 | 理查德·费曼《费曼讲物理：入门》 | 已蒸馏 7 张 | `books/p050-feimanjiangwulirumen/` |
-| 051 | 理查德·道金斯《自私的基因》 | 待蒸馏 | `books/p051-zisidejiyin/` |
-| 052 | 约翰·道尔顿《化学哲学新体系》 | 待蒸馏 | `books/p052-huaxuezhexuexintixi/` |
-| 053 | 艾萨克·阿西莫夫《宇宙》 | 待蒸馏 | `books/p053-yuzhou/` |
+| 051 | 理查德·道金斯《自私的基因》 | 已蒸馏 8 张 | `books/p051-zisidejiyin/` |
+| 052 | 约翰·道尔顿《化学哲学新体系》 | 已蒸馏 7 张 | `books/p052-huaxuezhexuexintixi/` |
+| 053 | 艾萨克·阿西莫夫《宇宙》 | 已蒸馏 7 张 | `books/p053-yuzhou/` |
 | 054 | 莫汉·马修、克里斯托弗·斯蒂芬斯《爱思唯尔科学哲学手册·生物学哲学》 | 待蒸馏 | `books/p054-aisiweierkexuezhexueshou/` |
 | 055 | 詹姆斯·D·沃森《双螺旋》 | 待蒸馏 | `books/p055-shuangluoxuan/` |
 | 056 | 詹姆斯·里迪克·柏廷顿《化学简史》 | 待蒸馏 | `books/p056-huaxuejianshi/` |
