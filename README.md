@@ -261,9 +261,9 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 | 007 | 伽利略·伽利雷《关于两门新科学的对话》 | 已蒸馏 7 张 | `books/p007-guanyuliangmenxinkexuede/` |
 | 008 | 保罗·费耶阿本德《反对方法》 | 已蒸馏 7 张 | `books/p008-fanduifangfa/` |
 | 009 | 卡尔·古斯塔夫·亨普尔《自然科学的哲学》 | 已蒸馏 7 张 | `books/p009-zirankexuedezhexue/` |
-| 010 | 卡尔·波普尔《科学发现的逻辑》 | 待蒸馏 | `books/p010-kexuefaxiandeluoji/` |
-| 011 | 史蒂文·温伯格《最初三分钟》 | 待蒸馏 | `books/p011-zuichusanfenzhong/` |
-| 012 | 吴国盛《科学的历程》 | 待蒸馏 | `books/p012-kexuedelicheng/` |
+| 010 | 卡尔·波普尔《科学发现的逻辑》 | 已蒸馏 7 张 | `books/p010-kexuefaxiandeluoji/` |
+| 011 | 史蒂文·温伯格《最初三分钟》 | 已蒸馏 7 张 | `books/p011-zuichusanfenzhong/` |
+| 012 | 吴国盛《科学的历程》 | 已蒸馏 7 张 | `books/p012-kexuedelicheng/` |
 | 013 | 大卫·克里斯蒂安《时间地图》 | 待蒸馏 | `books/p013-shijianditu/` |
 | 014 | 大卫·萨尔斯堡《女士品茶》 | 待蒸馏 | `books/p014-nvshipincha/` |
 | 015 | 威廉·惠威尔《科学思想史》 | 待蒸馏 | `books/p015-kexuesixiangshi/` |
