@@ -276,9 +276,9 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 | 022 | 托马斯·塞缪尔·库恩《哥白尼革命》 | 已蒸馏 7 张 | `books/p022-gebainigeming/` |
 | 023 | 托马斯·塞缪尔·库恩《科学革命的结构》 | 已蒸馏 7 张 | `books/p023-kexuegemingdejiegou/` |
 | 024 | 拉里·劳丹《进步及其问题》 | 已蒸馏 7 张 | `books/p024-jinbujiqiwenti/` |
-| 025 | 昂利·彭加勒《科学与假设》 | 待蒸馏 | `books/p025-kexueyujiashe/` |
-| 026 | 普雷斯顿·詹姆斯《地理学思想史》 | 待蒸馏 | `books/p026-dilixuesixiangshi/` |
-| 027 | 李约瑟《中国科学技术史》 | 待蒸馏 | `books/p027-zhongguokexuejishushi/` |
+| 025 | 昂利·彭加勒《科学与假设》 | 已蒸馏 7 张 | `books/p025-kexueyujiashe/` |
+| 026 | 普雷斯顿·詹姆斯《地理学思想史》 | 已蒸馏 7 张 | `books/p026-dilixuesixiangshi/` |
+| 027 | 李约瑟《中国科学技术史》 | 已蒸馏 7 张 | `books/p027-zhongguokexuejishushi/` |
 | 028 | 查尔斯·吉利斯皮《创世记与地质学》 | 待蒸馏 | `books/p028-chuangshijiyudizhixue/` |
 | 029 | 梁启超《中国近三百年学术史》 | 待蒸馏 | `books/p029-zhongguojinsanbainianxue/` |
 | 030 | 汪诘《星空的琴弦：天文学史话》 | 待蒸馏 | `books/p030-xingkongdeqinxiantianwe/` |
