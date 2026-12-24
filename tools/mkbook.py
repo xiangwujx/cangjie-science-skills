@@ -11,7 +11,7 @@ DATE = "2026-12-24"
 
 BOOK_README = """# {label} · 仓颉 Skill 项目
 
-- 源稿：`{src}`（名著简牍 · 科学史与科学哲学卷）
+- 源稿：`{src}`（名著简牍 · {volume}）
 - 编号：`{idx}`
 - 作者：{author}
 - 卡片：{n} 个，见 [Skill 索引](SKILL-INDEX.md)
@@ -106,7 +106,7 @@ def main(idx):
 
     io.open(os.path.join(d, "README.md"), "w", encoding="utf-8", newline="\n").write(
         BOOK_README.format(label=data["label"], src=data["src"], idx=idx, author=data["author"],
-                           n=len(rows), date=DATE))
+                           n=len(rows), date=DATE, volume=data.get("volume", "科学史与科学哲学卷")))
     lines = ["# %s · Skill 索引" % data["label"], "",
              "- 源稿：`%s`" % data["src"], "- 卡片数：%d" % len(rows), "",
              "| # | Skill | 名称 | 何时用 |", "|---|---|---|---|"]
