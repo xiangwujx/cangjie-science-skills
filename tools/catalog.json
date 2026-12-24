@@ -1,0 +1,282 @@
+[
+ {
+  "idx": "p001",
+  "dir": "p001-xinwulixuededansheng",
+  "label": "I.伯纳德·科恩《新物理学的诞生》",
+  "author": "I.伯纳德·科恩",
+  "title": "新物理学的诞生",
+  "src": "I.伯纳德·科恩《新物理学的诞生》SY.md"
+ },
+ {
+  "idx": "p002",
+  "dir": "p002-kexueshidaolun",
+  "label": "乔治·萨顿《科学史导论》",
+  "author": "乔治·萨顿",
+  "title": "科学史导论",
+  "src": "乔治·萨顿《科学史导论》SY.md"
+ },
+ {
+  "idx": "p003",
+  "dir": "p003-congfengbishijiedaowuxia",
+  "label": "亚历山大·柯瓦雷《从封闭世界到无限宇宙》",
+  "author": "亚历山大·柯瓦雷",
+  "title": "从封闭世界到无限宇宙",
+  "src": "亚历山大·柯瓦雷《从封闭世界到无限宇宙》SY.md"
+ },
+ {
+  "idx": "p004",
+  "dir": "p004-wulixue",
+  "label": "亚里士多德《物理学》",
+  "author": "亚里士多德",
+  "title": "物理学",
+  "src": "亚里士多德《物理学》Y.md"
+ },
+ {
+  "idx": "p005",
+  "dir": "p005-kexueyanjiuganglingfangf",
+  "label": "伊姆雷·拉卡托斯《科学研究纲领方法论》",
+  "author": "伊姆雷·拉卡托斯",
+  "title": "科学研究纲领方法论",
+  "src": "伊姆雷·拉卡托斯《科学研究纲领方法论》.md"
+ },
+ {
+  "idx": "p006",
+  "dir": "p006-biaozhengyuganyu",
+  "label": "伊恩·哈金《表征与干预》",
+  "author": "伊恩·哈金",
+  "title": "表征与干预",
+  "src": "伊恩·哈金《表征与干预》SY.md"
+ },
+ {
+  "idx": "p007",
+  "dir": "p007-guanyuliangmenxinkexuede",
+  "label": "伽利略·伽利雷《关于两门新科学的对话》",
+  "author": "伽利略·伽利雷",
+  "title": "关于两门新科学的对话",
+  "src": "伽利略·伽利雷《关于两门新科学的对话》LY.md"
+ },
+ {
+  "idx": "p008",
+  "dir": "p008-fanduifangfa",
+  "label": "保罗·费耶阿本德《反对方法》",
+  "author": "保罗·费耶阿本德",
+  "title": "反对方法",
+  "src": "保罗·费耶阿本德《反对方法》LY.md"
+ },
+ {
+  "idx": "p009",
+  "dir": "p009-zirankexuedezhexue",
+  "label": "卡尔·古斯塔夫·亨普尔《自然科学的哲学》",
+  "author": "卡尔·古斯塔夫·亨普尔",
+  "title": "自然科学的哲学",
+  "src": "卡尔·古斯塔夫·亨普尔《自然科学的哲学》SY.md"
+ },
+ {
+  "idx": "p010",
+  "dir": "p010-kexuefaxiandeluoji",
+  "label": "卡尔·波普尔《科学发现的逻辑》",
+  "author": "卡尔·波普尔",
+  "title": "科学发现的逻辑",
+  "src": "卡尔·波普尔《科学发现的逻辑》@.md"
+ },
+ {
+  "idx": "p011",
+  "dir": "p011-zuichusanfenzhong",
+  "label": "史蒂文·温伯格《最初三分钟》",
+  "author": "史蒂文·温伯格",
+  "title": "最初三分钟",
+  "src": "史蒂文·温伯格《最初三分钟》SY.md"
+ },
+ {
+  "idx": "p012",
+  "dir": "p012-kexuedelicheng",
+  "label": "吴国盛《科学的历程》",
+  "author": "吴国盛",
+  "title": "科学的历程",
+  "src": "吴国盛《科学的历程》.md"
+ },
+ {
+  "idx": "p013",
+  "dir": "p013-shijianditu",
+  "label": "大卫·克里斯蒂安《时间地图》",
+  "author": "大卫·克里斯蒂安",
+  "title": "时间地图",
+  "src": "大卫·克里斯蒂安《时间地图》SY.md"
+ },
+ {
+  "idx": "p014",
+  "dir": "p014-nvshipincha",
+  "label": "大卫·萨尔斯堡《女士品茶》",
+  "author": "大卫·萨尔斯堡",
+  "title": "女士品茶",
+  "src": "大卫·萨尔斯堡《女士品茶》SY.md"
+ },
+ {
+  "idx": "p015",
+  "dir": "p015-kexuesixiangshi",
+  "label": "威廉·惠威尔《科学思想史》",
+  "author": "威廉·惠威尔",
+  "title": "科学思想史",
+  "src": "威廉·惠威尔《科学思想史》.md"
+ },
+ {
+  "idx": "p016",
+  "dir": "p016-kexuetongshicongzhexued",
+  "label": "安德鲁·埃德 莱斯利·科马克《科学通史：从哲学到功用》",
+  "author": "安德鲁·埃德 莱斯利·科马克",
+  "title": "科学通史：从哲学到功用",
+  "src": "安德鲁·埃德 莱斯利·科马克《科学通史：从哲学到功用》.md"
+ },
+ {
+  "idx": "p017",
+  "dir": "p017-kexuedexingxiang",
+  "label": "巴斯·C·范·弗拉森《科学的形象》",
+  "author": "巴斯·C·范·弗拉森",
+  "title": "科学的形象",
+  "src": "巴斯·C·范·弗拉森《科学的形象》SY.md"
+ },
+ {
+  "idx": "p018",
+  "dir": "p018-xueshudeweidafuxing",
+  "label": "弗朗西斯·培根《学术的伟大复兴》",
+  "author": "弗朗西斯·培根",
+  "title": "学术的伟大复兴",
+  "src": "弗朗西斯·培根《学术的伟大复兴》Y.md"
+ },
+ {
+  "idx": "p019",
+  "dir": "p019-xingongju",
+  "label": "弗朗西斯·培根《新工具》",
+  "author": "弗朗西斯·培根",
+  "title": "新工具",
+  "src": "弗朗西斯·培根《新工具》.md"
+ },
+ {
+  "idx": "p020",
+  "dir": "p020-shengwuxuezhexue",
+  "label": "恩斯特·迈尔《生物学哲学》",
+  "author": "恩斯特·迈尔",
+  "title": "生物学哲学",
+  "src": "恩斯特·迈尔《生物学哲学》SY.md"
+ },
+ {
+  "idx": "p021",
+  "dir": "p021-ganjuedefenxi",
+  "label": "恩斯特·马赫《感觉的分析》",
+  "author": "恩斯特·马赫",
+  "title": "感觉的分析",
+  "src": "恩斯特·马赫《感觉的分析》Y.md"
+ },
+ {
+  "idx": "p022",
+  "dir": "p022-gebainigeming",
+  "label": "托马斯·塞缪尔·库恩《哥白尼革命》",
+  "author": "托马斯·塞缪尔·库恩",
+  "title": "哥白尼革命",
+  "src": "托马斯·塞缪尔·库恩《哥白尼革命》SY.md"
+ },
+ {
+  "idx": "p023",
+  "dir": "p023-kexuegemingdejiegou",
+  "label": "托马斯·塞缪尔·库恩《科学革命的结构》",
+  "author": "托马斯·塞缪尔·库恩",
+  "title": "科学革命的结构",
+  "src": "托马斯·塞缪尔·库恩《科学革命的结构》LY .md"
+ },
+ {
+  "idx": "p024",
+  "dir": "p024-jinbujiqiwenti",
+  "label": "拉里·劳丹《进步及其问题》",
+  "author": "拉里·劳丹",
+  "title": "进步及其问题",
+  "src": "拉里·劳丹《进步及其问题》SY.md"
+ },
+ {
+  "idx": "p025",
+  "dir": "p025-kexueyujiashe",
+  "label": "昂利·彭加勒《科学与假设》",
+  "author": "昂利·彭加勒",
+  "title": "科学与假设",
+  "src": "昂利·彭加勒《科学与假设》.md"
+ },
+ {
+  "idx": "p026",
+  "dir": "p026-dilixuesixiangshi",
+  "label": "普雷斯顿·詹姆斯《地理学思想史》",
+  "author": "普雷斯顿·詹姆斯",
+  "title": "地理学思想史",
+  "src": "普雷斯顿·詹姆斯《地理学思想史》J.md"
+ },
+ {
+  "idx": "p027",
+  "dir": "p027-zhongguokexuejishushi",
+  "label": "李约瑟《中国科学技术史》",
+  "author": "李约瑟",
+  "title": "中国科学技术史",
+  "src": "李约瑟《中国科学技术史》.md"
+ },
+ {
+  "idx": "p028",
+  "dir": "p028-chuangshijiyudizhixue",
+  "label": "查尔斯·吉利斯皮《创世记与地质学》",
+  "author": "查尔斯·吉利斯皮",
+  "title": "创世记与地质学",
+  "src": "查尔斯·吉利斯皮《创世记与地质学》SY.md"
+ },
+ {
+  "idx": "p029",
+  "dir": "p029-zhongguojinsanbainianxue",
+  "label": "梁启超《中国近三百年学术史》",
+  "author": "梁启超",
+  "title": "中国近三百年学术史",
+  "src": "梁启超《中国近三百年学术史》.md"
+ },
+ {
+  "idx": "p030",
+  "dir": "p030-xingkongdeqinxiantianwe",
+  "label": "汪诘《星空的琴弦：天文学史话》",
+  "author": "汪诘",
+  "title": "星空的琴弦：天文学史话",
+  "src": "汪诘《星空的琴弦：天文学史话》J.md"
+ },
+ {
+  "idx": "p031",
+  "dir": "p031-kexuedeshehuigongneng",
+  "label": "贝尔纳《科学的社会功能》",
+  "author": "贝尔纳",
+  "title": "科学的社会功能",
+  "src": "贝尔纳《科学的社会功能》.md"
+ },
+ {
+  "idx": "p032",
+  "dir": "p032-gerenzhishi",
+  "label": "迈克尔·波兰尼《个人知识》",
+  "author": "迈克尔·波兰尼",
+  "title": "个人知识",
+  "src": "迈克尔·波兰尼《个人知识》@.md"
+ },
+ {
+  "idx": "p033",
+  "dir": "p033-kexueyujindaishijie",
+  "label": "阿尔弗雷德·诺思·怀特海《科学与近代世界》",
+  "author": "阿尔弗雷德·诺思·怀特海",
+  "title": "科学与近代世界",
+  "src": "阿尔弗雷德·诺思·怀特海《科学与近代世界》.md"
+ },
+ {
+  "idx": "p034",
+  "dir": "p034-shijiewenmingzhongdejish",
+  "label": "阿诺德·佩西、白馥兰《世界文明中的技术》",
+  "author": "阿诺德·佩西、白馥兰",
+  "title": "世界文明中的技术",
+  "src": "阿诺德·佩西、白馥兰《世界文明中的技术》.md"
+ },
+ {
+  "idx": "p035",
+  "dir": "p035-liangzilixuedezhexue",
+  "label": "马克斯·雅默《量子力学的哲学》",
+  "author": "马克斯·雅默",
+  "title": "量子力学的哲学",
+  "src": "马克斯·雅默《量子力学的哲学》LY.md"
+ }
+]

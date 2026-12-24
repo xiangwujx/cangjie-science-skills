@@ -245,3 +245,46 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 - [来源与质量审计](books/spinoza-ethics/audits/source-and-quality-audit.md)
 
 本批次依据 Project Gutenberg #15497 的荷兰文译本（Nico van Suchtelen 译、导、注）提炼17个主题 Skill，组成8组配对能力并设1个全书结构审计 Skill。严格区分《伦理学》五部分正文、《知性改进论》引论性译文与译者前言；中文内容为依据荷兰文译文的概念性转述，不冒充拉丁文原文校勘。
+
+## 科学史与科学哲学卷（新增 35 册）
+
+以「名著简牍·科学史与科学哲学」解析稿为底本（同名 .md/.docx 取 .md），按一册一书蒸馏；卡片格式沿用 RIA++，目录与规模见下表。
+
+| # | 书目 | 状态 | 目录 |
+|---|---|---|---|
+| 001 | I.伯纳德·科恩《新物理学的诞生》 | 已蒸馏 7 张 | `books/p001-xinwulixuededansheng/` |
+| 002 | 乔治·萨顿《科学史导论》 | 已蒸馏 7 张 | `books/p002-kexueshidaolun/` |
+| 003 | 亚历山大·柯瓦雷《从封闭世界到无限宇宙》 | 已蒸馏 7 张 | `books/p003-congfengbishijiedaowuxia/` |
+| 004 | 亚里士多德《物理学》 | 已蒸馏 7 张 | `books/p004-wulixue/` |
+| 005 | 伊姆雷·拉卡托斯《科学研究纲领方法论》 | 已蒸馏 7 张 | `books/p005-kexueyanjiuganglingfangf/` |
+| 006 | 伊恩·哈金《表征与干预》 | 已蒸馏 7 张 | `books/p006-biaozhengyuganyu/` |
+| 007 | 伽利略·伽利雷《关于两门新科学的对话》 | 待蒸馏 | `books/p007-guanyuliangmenxinkexuede/` |
+| 008 | 保罗·费耶阿本德《反对方法》 | 待蒸馏 | `books/p008-fanduifangfa/` |
+| 009 | 卡尔·古斯塔夫·亨普尔《自然科学的哲学》 | 待蒸馏 | `books/p009-zirankexuedezhexue/` |
+| 010 | 卡尔·波普尔《科学发现的逻辑》 | 待蒸馏 | `books/p010-kexuefaxiandeluoji/` |
+| 011 | 史蒂文·温伯格《最初三分钟》 | 待蒸馏 | `books/p011-zuichusanfenzhong/` |
+| 012 | 吴国盛《科学的历程》 | 待蒸馏 | `books/p012-kexuedelicheng/` |
+| 013 | 大卫·克里斯蒂安《时间地图》 | 待蒸馏 | `books/p013-shijianditu/` |
+| 014 | 大卫·萨尔斯堡《女士品茶》 | 待蒸馏 | `books/p014-nvshipincha/` |
+| 015 | 威廉·惠威尔《科学思想史》 | 待蒸馏 | `books/p015-kexuesixiangshi/` |
+| 016 | 安德鲁·埃德 莱斯利·科马克《科学通史：从哲学到功用》 | 待蒸馏 | `books/p016-kexuetongshicongzhexued/` |
+| 017 | 巴斯·C·范·弗拉森《科学的形象》 | 待蒸馏 | `books/p017-kexuedexingxiang/` |
+| 018 | 弗朗西斯·培根《学术的伟大复兴》 | 待蒸馏 | `books/p018-xueshudeweidafuxing/` |
+| 019 | 弗朗西斯·培根《新工具》 | 待蒸馏 | `books/p019-xingongju/` |
+| 020 | 恩斯特·迈尔《生物学哲学》 | 待蒸馏 | `books/p020-shengwuxuezhexue/` |
+| 021 | 恩斯特·马赫《感觉的分析》 | 待蒸馏 | `books/p021-ganjuedefenxi/` |
+| 022 | 托马斯·塞缪尔·库恩《哥白尼革命》 | 待蒸馏 | `books/p022-gebainigeming/` |
+| 023 | 托马斯·塞缪尔·库恩《科学革命的结构》 | 待蒸馏 | `books/p023-kexuegemingdejiegou/` |
+| 024 | 拉里·劳丹《进步及其问题》 | 待蒸馏 | `books/p024-jinbujiqiwenti/` |
+| 025 | 昂利·彭加勒《科学与假设》 | 待蒸馏 | `books/p025-kexueyujiashe/` |
+| 026 | 普雷斯顿·詹姆斯《地理学思想史》 | 待蒸馏 | `books/p026-dilixuesixiangshi/` |
+| 027 | 李约瑟《中国科学技术史》 | 待蒸馏 | `books/p027-zhongguokexuejishushi/` |
+| 028 | 查尔斯·吉利斯皮《创世记与地质学》 | 待蒸馏 | `books/p028-chuangshijiyudizhixue/` |
+| 029 | 梁启超《中国近三百年学术史》 | 待蒸馏 | `books/p029-zhongguojinsanbainianxue/` |
+| 030 | 汪诘《星空的琴弦：天文学史话》 | 待蒸馏 | `books/p030-xingkongdeqinxiantianwe/` |
+| 031 | 贝尔纳《科学的社会功能》 | 待蒸馏 | `books/p031-kexuedeshehuigongneng/` |
+| 032 | 迈克尔·波兰尼《个人知识》 | 待蒸馏 | `books/p032-gerenzhishi/` |
+| 033 | 阿尔弗雷德·诺思·怀特海《科学与近代世界》 | 待蒸馏 | `books/p033-kexueyujindaishijie/` |
+| 034 | 阿诺德·佩西、白馥兰《世界文明中的技术》 | 待蒸馏 | `books/p034-shijiewenmingzhongdejish/` |
+| 035 | 马克斯·雅默《量子力学的哲学》 | 待蒸馏 | `books/p035-liangzilixuedezhexue/` |
+
