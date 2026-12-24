@@ -266,7 +266,7 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 | 012 | 吴国盛《科学的历程》 | 已蒸馏 7 张 | `books/p012-kexuedelicheng/` |
 | 013 | 大卫·克里斯蒂安《时间地图》 | 已蒸馏 7 张 | `books/p013-shijianditu/` |
 | 014 | 大卫·萨尔斯堡《女士品茶》 | 已蒸馏 7 张 | `books/p014-nvshipincha/` |
-| 015 | 威廉·惠威尔《科学思想史》 | 待蒸馏 | `books/p015-kexuesixiangshi/` |
+| 015 | 威廉·惠威尔《科学思想史》 | 已蒸馏 6 张 | `books/p015-kexuesixiangshi/` |
 | 016 | 安德鲁·埃德 莱斯利·科马克《科学通史：从哲学到功用》 | 待蒸馏 | `books/p016-kexuetongshicongzhexued/` |
 | 017 | 巴斯·C·范·弗拉森《科学的形象》 | 待蒸馏 | `books/p017-kexuedexingxiang/` |
 | 018 | 弗朗西斯·培根《学术的伟大复兴》 | 待蒸馏 | `books/p018-xueshudeweidafuxing/` |

@@ -102,7 +102,7 @@
    "chapter": "锚点制度",
    "tags": ["whewell", "citation", "anchor", "cangjie"],
    "related": ["cangjie-citation-correction", "cangjie-history-philosophy-unity"],
-   "r": "解析稿据合规说明指出：版本为《科学思想史》（History of Scientific Ideas），两卷，伦敦 John W. Parker and Son，1858 年；电子本据 Project Gutenberg eBook #69093（两卷合刻，底本为图书馆扫描本），以 {N} 标原书页码，以 {{N}} 标卷内重排页，脚注编号作 [n\m]；凡英文引文皆据该电子本逐字摘录，页码为原书页码，行号为电子文本行号而非原书行号（合规说明〔溯源〕）。",
+   "r": "解析稿据合规说明指出：版本为《科学思想史》（History of Scientific Ideas），两卷，伦敦 John W. Parker and Son，1858 年；电子本据 Project Gutenberg eBook #69093（两卷合刻，底本为图书馆扫描本），以 {N} 标原书页码，以 {{N}} 标卷内重排页，脚注编号作 n/m 形式；凡英文引文皆据该电子本逐字摘录，页码为原书页码，行号为电子文本行号而非原书行号（合规说明〔溯源〕）。",
    "i": "两种页码，别混着写。",
    "a1": "解析稿明列两卷版、电子本标记与引文规则（合规说明）。",
    "a2": "做引注规范；做读书笔记；做课程讲义；做论文写作。",
