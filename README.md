@@ -258,9 +258,9 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 | 004 | 亚里士多德《物理学》 | 已蒸馏 7 张 | `books/p004-wulixue/` |
 | 005 | 伊姆雷·拉卡托斯《科学研究纲领方法论》 | 已蒸馏 7 张 | `books/p005-kexueyanjiuganglingfangf/` |
 | 006 | 伊恩·哈金《表征与干预》 | 已蒸馏 7 张 | `books/p006-biaozhengyuganyu/` |
-| 007 | 伽利略·伽利雷《关于两门新科学的对话》 | 待蒸馏 | `books/p007-guanyuliangmenxinkexuede/` |
-| 008 | 保罗·费耶阿本德《反对方法》 | 待蒸馏 | `books/p008-fanduifangfa/` |
-| 009 | 卡尔·古斯塔夫·亨普尔《自然科学的哲学》 | 待蒸馏 | `books/p009-zirankexuedezhexue/` |
+| 007 | 伽利略·伽利雷《关于两门新科学的对话》 | 已蒸馏 7 张 | `books/p007-guanyuliangmenxinkexuede/` |
+| 008 | 保罗·费耶阿本德《反对方法》 | 已蒸馏 7 张 | `books/p008-fanduifangfa/` |
+| 009 | 卡尔·古斯塔夫·亨普尔《自然科学的哲学》 | 已蒸馏 7 张 | `books/p009-zirankexuedezhexue/` |
 | 010 | 卡尔·波普尔《科学发现的逻辑》 | 待蒸馏 | `books/p010-kexuefaxiandeluoji/` |
 | 011 | 史蒂文·温伯格《最初三分钟》 | 待蒸馏 | `books/p011-zuichusanfenzhong/` |
 | 012 | 吴国盛《科学的历程》 | 待蒸馏 | `books/p012-kexuedelicheng/` |
