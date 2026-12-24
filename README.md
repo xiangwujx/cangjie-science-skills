@@ -273,9 +273,9 @@ Rebière 书目是多作者引文与趣闻汇编，不能视为单一作者的�
 | 019 | 弗朗西斯·培根《新工具》 | 已蒸馏 7 张 | `books/p019-xingongju/` |
 | 020 | 恩斯特·迈尔《生物学哲学》 | 已蒸馏 7 张 | `books/p020-shengwuxuezhexue/` |
 | 021 | 恩斯特·马赫《感觉的分析》 | 已蒸馏 7 张 | `books/p021-ganjuedefenxi/` |
-| 022 | 托马斯·塞缪尔·库恩《哥白尼革命》 | 待蒸馏 | `books/p022-gebainigeming/` |
-| 023 | 托马斯·塞缪尔·库恩《科学革命的结构》 | 待蒸馏 | `books/p023-kexuegemingdejiegou/` |
-| 024 | 拉里·劳丹《进步及其问题》 | 待蒸馏 | `books/p024-jinbujiqiwenti/` |
+| 022 | 托马斯·塞缪尔·库恩《哥白尼革命》 | 已蒸馏 7 张 | `books/p022-gebainigeming/` |
+| 023 | 托马斯·塞缪尔·库恩《科学革命的结构》 | 已蒸馏 7 张 | `books/p023-kexuegemingdejiegou/` |
+| 024 | 拉里·劳丹《进步及其问题》 | 已蒸馏 7 张 | `books/p024-jinbujiqiwenti/` |
 | 025 | 昂利·彭加勒《科学与假设》 | 待蒸馏 | `books/p025-kexueyujiashe/` |
 | 026 | 普雷斯顿·詹姆斯《地理学思想史》 | 待蒸馏 | `books/p026-dilixuesixiangshi/` |
 | 027 | 李约瑟《中国科学技术史》 | 待蒸馏 | `books/p027-zhongguokexuejishushi/` |
