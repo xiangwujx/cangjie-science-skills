@@ -21,7 +21,7 @@
 | 1 | 惠威尔《科学思想史》（归纳科学史） | 25 张 | `skills/cangjie-whewell-*/`（早期扁平布局） |
 | 2 | 洛伦兹·奥肯《自然哲学纲要》 | 19 张 | `skills/oken-*/`（早期扁平布局；书目框架在 `books/oken-physiophilosophy/`，尚未单独出卡） |
 | 3 | 牛顿《自然哲学的数学原理》 | 14 张 | `books/newton-principia/` |
-| 4 | 康德《判断力批判》 | 13 张 + 跨书 4 | `books/kant-critique-of-judgement/` |
+| legacy | 康德《判断力批判》遗留镜像 | 13 张 + 跨书 4（归档，不计入catalog） | `books/kant-critique-of-judgement/`；唯一维护源见哲学库
 | 5 | T. R. 马尔萨斯《人口原理》 | 10 张 | `books/malthus-principle-of-population/` |
 | 6 | A. Rebière《数学与数学家：思考与趣闻》 | 15 张 + 跨书 5 | `books/rebiere-mathematics-and-mathematicians/` |
 | 7 | M. Moncalm《思想与语言的起源》 | 8 张 | `books/moncalm-origin-thought-speech/` |
@@ -73,7 +73,7 @@
 - [17 个 Skill 索引](books/kant-critique-of-judgement/SKILL-INDEX.md)
 - [来源与质量审计](books/kant-critique-of-judgement/audits/source-and-quality-audit.md)
 
-康德书目首轮含 14 个原著 Skill 与 4 个跨书目 Skill。康德的审美判断、目的论判断与惠威尔、奥肯的理论保持各自边界。
+该遗留镜像含 13 个原著 Skill 与 4 个跨书目 Skill，仅作历史归档，不作为科学库活动Skill调用。康德的审美判断、目的论判断与惠威尔、奥肯的理论保持各自边界。
 
 
 ## 第五部书目：A. Rebière《数学与数学家：思考与趣闻》
