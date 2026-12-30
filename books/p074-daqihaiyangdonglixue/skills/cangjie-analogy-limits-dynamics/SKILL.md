@@ -1,7 +1,7 @@
 ---
 name: cangjie-analogy-limits-dynamics
 description: |
-  当使用类比统一两系统时使用：三步——列出类比成立的条件（同一方程、相近参数范围）、指出失效处（边界条件、可压缩性、时间尺度差）、并置两方判断而不代裁；判据是「成立条件列出＋失效处指出＋戒代裁一句」。不适用于同质系统内部比较。英文触发：how far does the analogy go?
+  当比较大气与海洋动力学时使用：三步——识别共享的流体力学守恒框架、列出介质特有的热力学闭合和边界过程、判断具体类比在哪些尺度与假设下成立；判据是「共同机制＋差异清单＋适用范围」。英文触发：limits of atmosphere-ocean analogy.
 source_book: 阿德里安·吉尔《大气—海洋动力学》
 source_chapter: 立场·类比之限
 tags: [gill, critique, analogy, cangjie]
@@ -18,7 +18,7 @@ related_skills: [cangjie-one-fluid-two-media, cangjie-ekman-suction]
 
 ## I — 方法论骨架
 
-方程同，边界不同，类比就有边。
+共享基本方程不意味着全部过程等价；类比必须连同状态方程、热力学过程、边界与尺度条件一起检验。
 
 ## A1 — 原著中的应用
 
@@ -30,10 +30,10 @@ related_skills: [cangjie-one-fluid-two-media, cangjie-ekman-suction]
 
 ## E — 可执行步骤
 
-1. 列成立条件
-2. 指失效处
-3. 戒代裁
-4. 判一句：这个类比在哪一步开始不成立
+1. 写明共享的基本守恒方程与动力学机制。
+2. 列出介质状态方程、热力学闭合、辐射/湿过程及边界条件差异。
+3. 明确比较所处的尺度、纬度与近似条件。
+4. 分别指出类比成立范围与失效环节，不以统一框架抹平物理差异。
 
 **预期产出**：成立条件＋失效处＋代裁警戒。
 
@@ -41,7 +41,7 @@ related_skills: [cangjie-one-fluid-two-media, cangjie-ekman-suction]
 
 ## B — 边界
 
-★形式类比有边★。
+★共同方程不等于过程完全等价★。
 
 ### 使用纪律
 
