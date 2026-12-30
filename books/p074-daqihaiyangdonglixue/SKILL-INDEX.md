@@ -13,6 +13,4 @@
 | 6 | `cangjie-rossby-westward` | 罗斯贝波：β效应、相速与群速 | 区分本征相速、群速与背景流传播。 |
 | 7 | `cangjie-ekman-suction` | 埃克曼层与埃克曼抽吸：从风应力到垂向运动 | 由输运辐合/辐散判断垂向响应。 |
 | 8 | `cangjie-analogy-limits-dynamics` | 统一的类比能走多远：追问而不裁决 | 同一组方程，两种介质，边界不一样。 |
-| 9 | `cangjie-progressive-equilibrium-modeling` | 逐层加入过程的平衡建模 | 先建最简基准态，再逐项加入过程并检验增量影响。 |
-
-| 10 | `cangjie-interface-flux-budget-buoyancy` | 海气界面通量—收支—浮力响应追踪 | 从界面交换通量出发，沿守恒收支追踪海表状态与环流响应。 |
+| 9 | `cangjie-progressive-equilibrium-modeling` | 逐层加入过程的平衡建模 | 先建最简基准态，再逐项加入过程并检验增量影响。 || 10 | `cangjie-interface-flux-budget-buoyancy` | 海气界面通量—收支—浮力响应追踪 | 从界面交换通量出发，沿守恒收支追踪海表状态与环流响应。 |
