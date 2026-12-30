@@ -1,6 +1,6 @@
 # 阿德里安·吉尔《大气—海洋动力学》 · Skill 索引
 - 源稿：`阿德里安·吉尔《大气—海洋动力学》.md`
-- 卡片数：11
+- 卡片数：12
 
 | # | Skill | 名称 | 何时用 |
 |---|---|---|---|
@@ -15,3 +15,4 @@
 | 9 | `cangjie-progressive-equilibrium-modeling` | 逐层加入过程的平衡建模 | 先建最简基准态，再逐项加入过程并检验增量影响。 |
 | 10 | `cangjie-interface-flux-budget-buoyancy` | 海气界面通量—收支—浮力响应追踪 | 从界面交换通量出发，沿守恒收支追踪海表状态与环流响应。 |
 | 11 | `cangjie-state-to-static-stability-diagnosis` | 从状态方程到静力稳定性诊断 | 先闭合介质状态，再用微团位移判断静力稳定性。 |
+| 12 | `cangjie-dual-form-conservation-equations` | 双表述守恒方程构造与闭合 | 随体变化与控制体通量必须表达同一守恒事实。 |
