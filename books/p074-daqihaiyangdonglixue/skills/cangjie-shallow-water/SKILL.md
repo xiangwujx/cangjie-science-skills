@@ -5,7 +5,7 @@ description: |
 source_book: 阿德里安·吉尔《大气—海洋动力学》
 source_chapter: 方法·浅水方程
 tags: [gill, method, equation, cangjie]
-related_skills: [cangjie-one-fluid-two-media, cangjie-deformation-radius]
+related_skills: [cangjie-one-fluid-two-media, cangjie-deformation-radius, cangjie-channel-seiche-tide-reduction]
 ---
 
 # 浅水化：把层结压成几层
@@ -55,6 +55,7 @@ Gill 第五章 §5.6 的原著阅读材料 *Chapter 5.1–5.6* 明确将浅水�
 
 - `cangjie-one-fluid-two-media`
 - `cangjie-deformation-radius`
+- `cangjie-channel-seiche-tide-reduction`
 
 ## 审计信息
 
